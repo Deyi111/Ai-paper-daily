@@ -1,61 +1,61 @@
-# 🤖 Embodied AI & Robotics Frontier Briefing (2026-11-30)
+# 🤖 Embodied AI & Robotics Frontier Briefing (2026-12-01)
 
 > *Automated Intelligence Briefing generated via custom ETL scoring pipeline. Prioritizes foundation models, manipulation, locomotion, and physical AI systems.*
 
 ---
 
-### Top 1: POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception
-- **Priority Score**: `160 pts` | **Published**: `2026-11-26`
-- **Focus Tracks**: `#humanoid` `#world model` `#locomotion`
-- **Key Authors**: Yiming Ren, Yichuan Yu, Aoru Xue et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.36413v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.36413v1)
+### Top 1: Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model
+- **Priority Score**: `225 pts` | **Published**: `2026-11-30`
+- **Focus Tracks**: `#humanoid` `#world model` `#quadruped` `#reinforcement learning` `#locomotion`
+- **Key Authors**: Matthias Heyrman, Marco Hutter
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.41771v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.41771v1)
 
 **Executive Abstract**:
-> Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts. We present POINT, a unified perception-to-action framework that enables reactive humanoid tennis using a single external LiDAR and onboard proprioception. To recover continuous 3D world states from sparse, asynchronous observations, POINT combines multimodal humanoid localization with physics-guided ball tracking, integrating proprioceptive motion, contact constraints, and bounce-aware trajectory refinement. To address uncertain interception decisions, we further introduce an Outcome-Aware Interception Planner that learns contact-time preferences and employs a rollout-supervised Contact-Event World Model to predict racket-ball interactions and return outcomes. This enables execution-aware plan selection from online observations without privileged future information. Under simulated perception, POINT achieves a 79.0% task-return rate, compared with 53.9% for our LATENT reproduction. On a regulation-size outdoor tennis court, POINT achieves a 70% racket-contact rate and a 20% successful-return rate across 20 trials with unmodified balls traveling at approximately 13.1 m/s, despite restricted robot locomotion.
+> Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry. New terrain or perception changes the query rather than what the world model learns. Policies are trained on 3D terrains that require contact-rich locomotion for climbing, and we demonstrate using 3D perception to pass under overhangs. A world model that predicts the contact force on every body of the robot also makes rewards on contact forces available in imagination, and cutting the gradient at terrain edges reduces falls. Compared to training in simulation with proximal policy optimization (PPO), TGI policies match or exceed its success rate, with more falls for the humanoid. Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.
 
 ---
 
-### Top 2: Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
-- **Priority Score**: `120 pts` | **Published**: `2026-11-26`
-- **Focus Tracks**: `#humanoid` `#locomotion`
-- **Key Authors**: Junyi Li
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.36684v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.36684v1)
+### Top 2: RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience
+- **Priority Score**: `175 pts` | **Published**: `2026-11-30`
+- **Focus Tracks**: `#world model` `#vision-language-action` `#vla`
+- **Key Authors**: Jiaqi Li, Guangming Wang, Shuntian Zheng et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.41672v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.41672v1)
 
 **Executive Abstract**:
-> Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety. This project develops a learning-based safety filtering framework to reduce collisions while maintaining the velocity-tracking capabilities of a nominal locomotion controller. The proposed safety filter maps visual observations and LiDAR point clouds and nominal velocity commands to safe ones. The filter is based on Hamilton-Jacobi reachability and is trained using actor-critic algorithms. The actor estimates the safest policy and the critic estimates the safety of that policy at different states. We evaluate vision-based, LiDAR-based, and multimodal safety filters, and the results demonstrate that they improve navigation safety. The LiDAR-Vision safety filters achieve the highest navigation success rate, the lowest collision rate, and the largest minimum obstacle distance, highlighting the benefits of combining complementary sensing modalities for safe navigation. We further deploy the framework on a Unitree G1 humanoid after fine-tuning the filters using trajectories collected from physical demonstrations. These findings show the potential of learning-based safety filtering and multimodal sensing for safer humanoid locomotion.
+> Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost. Retrieval offers a training-free alternative, yet memory-based methods often reuse recorded actions tied to the original scene geometry, while geometry-aware alternatives typically require heavier 3D perception. We observe that successful trajectories contain two distinct signals: a scene-specific motion path and the relative gripper--object geometry that defines successful interaction. The path may become invalid after scene and position changes, while the relative geometry can remain transferable and serve as a future target even in unseen cases. Based on this insight, we propose RAAG, a training-free framework that augments frozen VLAs with future targets retrieved from successful memories. RAAG retrieves geometrically compatible experience using gripper--object relations, retargets successful relations to the current scene, and gates guidance by policy risk and retrieval reliability. The frozen VLA still determines how to reach these targets, avoiding brittle action reuse. Across five benchmarks, two simulators, and a real robot, RAAG substantially improves frozen VLAs under distribution shifts, raising OpenVLA-OFT's success rate from 24.0% to 69.6% on ManiSkill3 OOD. These gains come with modest inference overhead of 38.6% additional latency on a single GPU and only 3.0 ms on dual GPUs, where retrieval runs in parallel with VLA inference. Code and data are available at https://github.com/JiaqiLi404/RAAG
 
 ---
 
-### Top 3: LEAP: Lean as Policy for Verifiable Robot Control
-- **Priority Score**: `115 pts` | **Published**: `2026-11-26`
-- **Focus Tracks**: `#vision-language-action` `#teleoperation`
-- **Key Authors**: Weichen Fan, Kairui Hu, Haiwen Diao et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.36564v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.36564v1)
+### Top 3: Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections
+- **Priority Score**: `135 pts` | **Published**: `2026-11-30`
+- **Focus Tracks**: `#vision-language-action` `#vla`
+- **Key Authors**: Jae Hun Hwang, Yechan Seo, Hong-In Won
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.41730v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.41730v1)
 
 **Executive Abstract**:
-> A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.
+> Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately revealed which change caused the larger loss for each policy. Across 12 original policy-gripper pairs, that comparison identified the better of two corrections: changing the wrist image or adjusting the gripper setup. One of four labels reversed on replication, so direct trials remain important when choosing a correction. For a rotated base frame, six probe motions let us calibrate commands for four relative-action policies without retraining. At $15^\circ$ yaw, successes rose from 18-74 to 87-114 per 120 episodes. Changes in wrist-image features ranked visual risk before execution, but missed failures caused by gripper physics. Two undocumented OpenVLA evaluation settings together changed success by 20 percentage points.
 
 ---
 
-### Top 4: MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies
-- **Priority Score**: `95 pts` | **Published**: `2026-11-26`
-- **Focus Tracks**: `#vision-language-action`
-- **Key Authors**: Hongze Fu, Shaolong Li, Byeongju Woo et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.36715v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.36715v1)
+### Top 4: WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
+- **Priority Score**: `135 pts` | **Published**: `2026-11-30`
+- **Focus Tracks**: `#humanoid` `#vla`
+- **Key Authors**: Yutian Zhang, Siyuan Ma, Runhan Huang et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.41697v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.41697v1)
 
 **Executive Abstract**:
-> Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled instants, and denser sampling raises the computational cost with every added frame. We introduce MotionMEM, which augments the frame memory with self-supervised motion tokens that record the changes between the sampled frames. A motion encoder, built on a frozen video VAE, summarizes each completed window of video into a single token. It is trained to reconstruct the rest of a window from its first frame, so the token captures what changed rather than appearance. On four motion-centric tasks derived from RoboMME, with the memory injected by modulation, adding frames to $π_{0.5}$ stops helping at 45% success, even with eight times the memory. In contrast, MotionMEM reaches 54% with about one sixth of those tokens. Frozen video features and an encoder trained by the action loss alone do not close this gap. The gain carries over to context injection on the same tasks, and to the 16 general memory tasks of RoboMME. Project website: https://hongzefu.github.io/motionmem
+> Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines.
 
 ---
 
-### Top 5: LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?
-- **Priority Score**: `90 pts` | **Published**: `2026-11-26`
-- **Focus Tracks**: `#vla`
-- **Key Authors**: Yuxiang Xie, Chenyu Zhang, Ho-Jui Fang et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.36670v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.36670v1)
+### Top 5: Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals
+- **Priority Score**: `135 pts` | **Published**: `2026-11-30`
+- **Focus Tracks**: `#vision-language-action` `#vla`
+- **Key Authors**: Aditya Parameshwaran, Nianyi Li, Yue Wang
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2611.41679v1) | [PDF Fulltext](http://arxiv.org/pdf/2611.41679v1)
 
 **Executive Abstract**:
-> General-purpose multimodal agents increasingly serve as robot policies that perceive, reason, and act through tools, but whether they use their own failures to improve subsequent actions remains unclear. Existing evaluations conflate clean execution with recovery, while success over repeated attempts can improve through resampling alone. We introduce LEAF (Learning From Failure Benchmark), comprising 40 manipulation tasks built around hidden traps that cannot be resolved by blindly repeating the initial strategy. LEAF supports interchangeable agent and robot harnesses above one MCP interface, while a fine-grained evaluator separates clean success, in-attempt repair, and cross-attempt recovery against memory-free controls. Evaluations establish causal diagnosis as the primary bottleneck for frontier agents: revealing the hidden cause largely eliminates their errors, while weaker agents struggle with diagnosis and execution. VLA and WAM policies show limited recovery after success-only fine-tuning. Retaining interaction history consistently outperforms memory-free retries, yet agents rarely restore undone subgoals and often rationalize subtle anomalies into false completion claims. LEAF-Lite, a prompt-only robot harness derived from these insights, achieves the highest observed first- and three-attempt success rates in our controlled harness comparison while reducing token use. We release the benchmark, code, interface, and over 6 million labeled replay frames with agent reasoning traces.
+> Vision-language-action (VLA) policies are developed mostly in quasi-static scenes and degrade sharply once the target object moves. The action chunks that realize the same grasp differ for every object velocity, and standard fine-tuning leaves the policy to learn this dependence from limited motion diversity. We propose Kinematic Residual Adaptation (KRA), which removes the predictable part of this dependence from the learning problem. KRA integrates a planning-time constant-acceleration forecast into object displacement over the action horizon and subtracts it from the translational targets of each demonstrated chunk. It then fine-tunes a pretrained flow-based VLA on the residual chunks and restores the same displacement after sampling. Training and generation are linked by an exact, invertible change of action coordinates that keeps the backbone's flow-matching objective and sampler. During execution, bounded velocity innovation adds a displacement-error correction without re-querying the policy. With simulator-state velocity, KRA raises the average success of a velocity-conditioned DynamicVLA on a low-clutter variant of the Dynamic Object Manipulation benchmark from 25.9\% to 30.8\%, improves three other VLA backbones, and increases moving-target tracking coverage at training and held-out speeds.
 
 ---
 
