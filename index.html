@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embodied AI & Robotics Intelligence Digest — December 03, 2026</title>
+    <title>Embodied AI & Robotics Intelligence Digest — December 04, 2026</title>
     <style>
         :root {
             --bg-base: #080c14;
@@ -242,7 +242,7 @@
         <header>
             <span class="pill-brand">Autonomous Research Intelligence</span>
             <h1>Embodied AI & Physical Frontier Briefing</h1>
-            <p class="subtitle">Compiled on December 03, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
+            <p class="subtitle">Compiled on December 04, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
             
             <div class="controls">
                 <input type="text" id="filterInput" class="search-box" placeholder="Filter papers by keywords (e.g. humanoid, tactile, diffusion)...">
@@ -251,257 +251,257 @@
 
         <main id="paperList">
             
-        <article class="paper-card" data-title="spatiosight: from motion intent to spatially informed flight actions for aerial vision-language navigation" data-summary="aerial vision-language navigation requires a uav to translate high-level task intent into 3d actions as motion continuously changes its pose and observation. direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. this spatial understanding is particularly important for continuous flight in open 3d space without predefined route-network constraints. we introduce spatiosight to provide spatial context aligned with intended motion, connecting task understanding and continuous flight through motion-intent-conditioned geometric prediction. the model extracts short-horizon relative motion intent from vision-language context, predicts the corresponding future 3d geometric features with a lightweight spatial world model, and combines these features with semantic context and the current state to generate fine-grained action sequences. two-stage training separates geometric transition learning from navigation policy adaptation, allowing the policy to use predicted geometry while preserving the learned motion-to-geometry mapping. on indooruav-vla, openfly, and openflyv2, spatiosight achieves overall success rates of 49.53%, 46.55%, and 60.00%, exceeding the strongest compared baselines by 7.77%, 15.09%, and 21.73%, respectively.">
+        <article class="paper-card" data-title="robomo: bridging humanoid motion generation and whole-body dynamics via a motion-tracker-guided differentiable world model" data-summary="humanoid robots have made significant progress in motion control and whole-body motion tracking. however, existing systems predominantly rely on preplanned trajectories or teleoperation. enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. this paper presents robomo, a condition-driven framework for whole-body motion generation and control. robomo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. these representations guide a latent-space conditional diffusion model to denoise gaussian noise and generate latent motion sequences. to support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. however, kinematic plausibility alone does not guarantee stable physical execution. to address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. the resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that robomo generates diverse, long-horizon whole-body motions. simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. project website:https://robo-mo.github.io.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #1</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">175</span>
+                    <span class="score-value">155</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation</h2>
+            <h2 class="paper-title">RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Zhen Li, Zhongrui You, Junli Liu et al.</span>
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Chenhui Dong, Zhipeng Wang, Haozhe Xu et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#world model</span><span class="badge">#vision-language-action</span><span class="badge">#vla</span>
+                <span class="badge">#humanoid</span><span class="badge">#world model</span><span class="badge">#teleoperation</span>
             </div>
             
-            <p class="paper-summary">Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important for continuous flight in open 3D space without predefined route-network constraints. We introduce SpatioSight to provide spatial context aligned with intended motion, connecting task understanding and continuous flight through motion-intent-conditioned geometric prediction. The model extracts short-horizon relative motion intent from vision-language context, predicts the corresponding future 3D geometric features with a lightweight spatial world model, and combines these features with semantic context and the current state to generate fine-grained action sequences. Two-stage training separates geometric transition learning from navigation policy adaptation, allowing the policy to use predicted geometry while preserving the learned motion-to-geometry mapping. On IndoorUAV-VLA, OpenFly, and OpenFlyV2, SpatioSight achieves overall success rates of 49.53%, 46.55%, and 60.00%, exceeding the strongest compared baselines by 7.77%, 15.09%, and 21.73%, respectively.</p>
+            <p class="paper-summary">Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04110v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.06159v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.04110v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.06159v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="look back, look ahead, act now: bridging world prediction and robot action" data-summary="recent vision-language-action (vla) models leverage pre-trained vision-language models (vlms) for robotic manipulation, while emerging world-action models (wams) extend this paradigm by anticipating future world states to guide action prediction. however, existing wams often rely on computationally expensive future video generation, while inaccurate predictions can mislead action generation and degrade manipulation performance. to address these challenges, we introduce gatewam, a confidence-gated world-action framework that unifies past observations, present perception, and predicted future goals for robotic manipulation. rather than synthesizing future videos, gatewam employs a multi-future prediction (mfp) module to predict multiple compact hypotheses about task-relevant stage goals, which are decoded into the policy's visual feature space. a reliability-aware action selector uses these hypotheses and policy-derived signals to choose between a future-conditioned action and an action generated without future guidance. by jointly incorporating historical observations, current visual information, and selected future guidance, gatewam enables past-present-future conditioning for goal-directed robot action prediction. we evaluate gatewam on 18 rlbench manipulation tasks and include real-robot deployments.">
+        <article class="paper-card" data-title="stylewarp: phase-aligned gait models for stylized, velocity-controllable robot locomotion" data-summary="robotic characters require believable, stylized locomotion under precise velocity control. their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. existing approaches struggle in this sparse setting: motion blending degrades when clips are misaligned, procedural gait generators are tailored to specific morphologies, and adversarial imitation learning suffers from style degradation under unseen velocity commands. we introduce stylewarp, a two-stage framework that achieves fine-grained velocity control across diverse robot morphologies while preserving artistic style. first, an encoder-decoder gait model, trained jointly with a learned phase warp, aligns a sparse set of gait cycles and their contact timings to synthesize kinematic references across continuous velocity commands. second, a reinforcement learning (rl) policy conditioned on the model's latent code learns to track these references in simulation. in simulated experiments with three morphologically diverse robots, our method produces more plausible references and more accurate velocity tracking than motion blending and adversarial imitation learning. we then demonstrate the resulting policies on all three robots in the real world. finally, we show that our method enables stylized, velocity-controllable locomotion on a simulated humanoid from only a few gait cycles of the 100style dataset.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #2</span>
+                <div class="score-badge">
+                    <span class="score-label">Priority Index</span>
+                    <span class="score-value">150</span>
+                </div>
+            </div>
+            
+            <h2 class="paper-title">StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion</h2>
+            
+            <div class="author-row">
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ David Müller, Sammy Christen, Dario Mylonopoulos et al.</span>
+            </div>
+            
+            <div class="badge-cluster">
+                <span class="badge">#humanoid</span><span class="badge">#reinforcement learning</span><span class="badge">#locomotion</span>
+            </div>
+            
+            <p class="paper-summary">Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. Existing approaches struggle in this sparse setting: motion blending degrades when clips are misaligned, procedural gait generators are tailored to specific morphologies, and adversarial imitation learning suffers from style degradation under unseen velocity commands. We introduce StyleWarp, a two-stage framework that achieves fine-grained velocity control across diverse robot morphologies while preserving artistic style. First, an encoder-decoder gait model, trained jointly with a learned phase warp, aligns a sparse set of gait cycles and their contact timings to synthesize kinematic references across continuous velocity commands. Second, a reinforcement learning (RL) policy conditioned on the model's latent code learns to track these references in simulation. In simulated experiments with three morphologically diverse robots, our method produces more plausible references and more accurate velocity tracking than motion blending and adversarial imitation learning. We then demonstrate the resulting policies on all three robots in the real world. Finally, we show that our method enables stylized, velocity-controllable locomotion on a simulated humanoid from only a few gait cycles of the 100STYLE dataset.</p>
+            
+            <div class="card-action-bar">
+                <a href="http://arxiv.org/pdf/2612.06111v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    View PDF
+                </a>
+                <a href="http://arxiv.org/abs/2612.06111v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    arXiv Page &rarr;
+                </a>
+            </div>
+        </article>
+        
+        <article class="paper-card" data-title="introspective features for failure prediction in vision-language-action models" data-summary="existing approaches for failure prediction in vision-language-action models (vlas) rely on information derived from policy inputs, outputs, and latent representations. however, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. we hypothesize that these patterns can support early and accurate prediction of a vla's eventual failure. to capture these patterns, we introduce wait features, a set of hypothesis-driven introspective features organized around four categories: world sensitivity, attention-attribution agreement, internal coordination, and temporal consistency. we then learn temporal patterns over these features using episode-level outcome labels. across three policy families and two libero-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.">
+            <div class="card-meta-top">
+                <span class="rank-tag">TOP #3</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
                     <span class="score-value">135</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action</h2>
+            <h2 class="paper-title">Introspective Features for Failure Prediction in Vision-Language-Action Models</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Zuoxu Wang, Davood Soleymanzadeh, Minghui Zheng et al.</span>
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Ziyao Shangguan, Ann Song, Tesca Fitzgerald</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating future world states to guide action prediction. However, existing WAMs often rely on computationally expensive future video generation, while inaccurate predictions can mislead action generation and degrade manipulation performance. To address these challenges, we introduce GateWAM, a confidence-gated world-action framework that unifies past observations, present perception, and predicted future goals for robotic manipulation. Rather than synthesizing future videos, GateWAM employs a Multi-Future Prediction (MFP) module to predict multiple compact hypotheses about task-relevant stage goals, which are decoded into the policy's visual feature space. A reliability-aware action selector uses these hypotheses and policy-derived signals to choose between a future-conditioned action and an action generated without future guidance. By jointly incorporating historical observations, current visual information, and selected future guidance, GateWAM enables past-present-future conditioning for goal-directed robot action prediction. We evaluate GateWAM on 18 RLBench manipulation tasks and include real-robot deployments.</p>
+            <p class="paper-summary">Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04141v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.06308v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.04141v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.06308v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="egoco: from egocentric perception to object-centric collaborative carrying" data-summary="two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. existing methods typically rely on external tracking or prescribed motion guidance. we propose egoco, a hierarchical framework that organizes navigation and coordination around the shared object using onboard lidar, proprioception, and inter-robot communication. a situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. for coordination, kinematic-consensus rl combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. a low-level controller trained for carrying executes these commands while maintaining balance and steady load support. experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two unitree g1 humanoids, demonstrate the effectiveness of egoco without external tracking.">
+        <article class="paper-card" data-title="agentic data curation: coding agents can train policies to privileged-code success rates" data-summary="many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. however, these policies can perform poorly and substantially underperform the privileged code that generated their data. we call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. to address this gap, we introduce agentic data curation, a novel, fully autonomous agentic robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. we find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. across 25 tasks on nine benchmarks, with policies from state-based bc-rnn to the vision-language-action models smolvla and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with agentic data curation, and some policies trained in simulation can transfer to real robots zero-shot.">
             <div class="card-meta-top">
-                <span class="rank-tag">TOP #3</span>
+                <span class="rank-tag">TOP #4</span>
+                <div class="score-badge">
+                    <span class="score-label">Priority Index</span>
+                    <span class="score-value">135</span>
+                </div>
+            </div>
+            
+            <h2 class="paper-title">Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</h2>
+            
+            <div class="author-row">
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen et al.</span>
+            </div>
+            
+            <div class="badge-cluster">
+                <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
+            </div>
+            
+            <p class="paper-summary">Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.</p>
+            
+            <div class="card-action-bar">
+                <a href="http://arxiv.org/pdf/2612.06252v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    View PDF
+                </a>
+                <a href="http://arxiv.org/abs/2612.06252v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    arXiv Page &rarr;
+                </a>
+            </div>
+        </article>
+        
+        <article class="paper-card" data-title="language to co-design (l2d): towards self evolving robots" data-summary="designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. this raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? we present language to co-design (l2d), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. l2d introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3d printed, and deployed on hardware. we demonstrate l2d on 15 tasks across five robot families, with two tasks on real hardware. real and simulation results are available on our project website.">
+            <div class="card-meta-top">
+                <span class="rank-tag">TOP #5</span>
+                <div class="score-badge">
+                    <span class="score-label">Priority Index</span>
+                    <span class="score-value">130</span>
+                </div>
+            </div>
+            
+            <h2 class="paper-title">Language to Co-Design (L2D): Towards Self Evolving Robots</h2>
+            
+            <div class="author-row">
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Kehlani Fay, Michael Tolley, Sha Yi et al.</span>
+            </div>
+            
+            <div class="badge-cluster">
+                <span class="badge">#humanoid</span><span class="badge">#quadruped</span>
+            </div>
+            
+            <p class="paper-summary">Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.</p>
+            
+            <div class="card-action-bar">
+                <a href="http://arxiv.org/pdf/2612.06259v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    View PDF
+                </a>
+                <a href="http://arxiv.org/abs/2612.06259v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    arXiv Page &rarr;
+                </a>
+            </div>
+        </article>
+        
+        <article class="paper-card" data-title="roboline: learning interaction-aware navigation from egocentric human videos" data-summary="for general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. while existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. we present roboline, the first multimodal framework for learning this task. learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. roboline addresses these challenges by grounding 3d entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. across unseen and zero-shot scenes, roboline achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 fps perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single gpu.">
+            <div class="card-meta-top">
+                <span class="rank-tag">TOP #6</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
                     <span class="score-value">125</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</h2>
+            <h2 class="paper-title">RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Qixin Xiao, Zhengjie Xu, Ye Li et al.</span>
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Mingfei Chen, Amrita Mazumdar, Elie Aljalbout et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#humanoid</span><span class="badge">#reinforcement learning</span>
             </div>
             
-            <p class="paper-summary">Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load support. Experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two Unitree G1 humanoids, demonstrate the effectiveness of EgoCo without external tracking.</p>
+            <p class="paper-summary">For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04361v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.06297v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.04361v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.06297v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="embodiverse: benchmarking general physical intelligence for open-world embodiments" data-summary="existing benchmarks for physical ai remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. we introduce embodiverse, the first large-scale benchmark focused on open-world embodiments and task scenarios. it comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. beyond ideal operating conditions, embodiverse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. by open-sourcing embodiverse, we provide a shared platform for advancing physical ai in the open world.">
+        <article class="paper-card" data-title="toccata: scaling dexterous hand-object tracking with physics simulation gradients" data-summary="learning robot dexterity from human hand-object interaction remains a central challenge. physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. we introduce toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. we further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. experiments show model gradients aligned with the simulator in every contact phase, higher success than ppo with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. finally, swapping these gradients for ppo on the same world model loses 19 percentage points.">
             <div class="card-meta-top">
-                <span class="rank-tag">TOP #4</span>
+                <span class="rank-tag">TOP #7</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">95</span>
+                    <span class="score-value">120</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>
+            <h2 class="paper-title">Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Chengyang Li, Bai Xu, Chi Su et al.</span>
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Tianhao Zang, Pengfei Zhou, Hanyu Zhou et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#locomotion</span><span class="badge">#actuator</span>
+                <span class="badge">#world model</span><span class="badge">#reinforcement learning</span>
             </div>
             
-            <p class="paper-summary">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</p>
+            <p class="paper-summary">Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04362v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.06199v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.04362v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.06199v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="somawam: learning how the body meets the world" data-summary="humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. recent world action models (wams) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. we introduce somawam, a body-grounded wam that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. specifically, we first augment video prediction with multi-view 2d skeletal maps that capture whole-body motion and encode joint torques through color. these compact, video-compatible representations expose body dynamics and contact-related actuation cues that are otherwise obscured from the egocentric view. building on these representations, a coding expert abstracts body-part dynamics into structured, interpretable relation code. this code specifies the interacting body parts and environmental entities, their interaction types, and how these interactions evolve over time. we integrate these video, body representations, relation code, and actions within a unified mixture-of-transformers architecture to support coordinated whole-body loco-manipulation. somawam achieves a 96.7% average success rate on simple benchmark, surpassing the strongest learned baseline and gpt-6 astra with access to demonstrations by 21.5 and 12.1 percentage points, respectively. across six real-world tasks on a unitree g1 humanoid robot, somawam outperforms the strongest baseline by 21.3 points in average progress score, demonstrating robust control. on the carry box task, it further demonstrates generalization across background and objects variations.">
+        <article class="paper-card" data-title="aligning imagination to action: self-imagination post-training for world action models" data-summary="world action models (wams) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. we refer to this as aligning imagination to action. however, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. to address this supervision mismatch, we propose self-imagination post-training (sip), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. the action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. sip selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. we evaluate sip on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.">
             <div class="card-meta-top">
-                <span class="rank-tag">TOP #5</span>
-                <div class="score-badge">
-                    <span class="score-label">Priority Index</span>
-                    <span class="score-value">95</span>
-                </div>
-            </div>
-            
-            <h2 class="paper-title">SomaWAM: Learning How the Body Meets the World</h2>
-            
-            <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Yinxi Wang, Yiming Zhang, Jiaming Liu et al.</span>
-            </div>
-            
-            <div class="badge-cluster">
-                <span class="badge">#humanoid</span>
-            </div>
-            
-            <p class="paper-summary">Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. Specifically, we first augment video prediction with multi-view 2D skeletal maps that capture whole-body motion and encode joint torques through color. These compact, video-compatible representations expose body dynamics and contact-related actuation cues that are otherwise obscured from the egocentric view. Building on these representations, a coding expert abstracts body-part dynamics into structured, interpretable relation code. This code specifies the interacting body parts and environmental entities, their interaction types, and how these interactions evolve over time. We integrate these video, body representations, relation code, and actions within a unified Mixture-of-Transformers architecture to support coordinated whole-body loco-manipulation. SomaWAM achieves a 96.7% average success rate on SIMPLE benchmark, surpassing the strongest learned baseline and GPT-6 Astra with access to demonstrations by 21.5 and 12.1 percentage points, respectively. Across six real-world tasks on a Unitree G1 humanoid robot, SomaWAM outperforms the strongest baseline by 21.3 points in average progress score, demonstrating robust control. On the Carry Box task, it further demonstrates generalization across background and objects variations.</p>
-            
-            <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04358v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                    View PDF
-                </a>
-                <a href="http://arxiv.org/abs/2612.04358v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    arXiv Page &rarr;
-                </a>
-            </div>
-        </article>
-        
-        <article class="paper-card" data-title="doomshift: how much adaptation do world models need under domain shift?" data-summary="world models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. a small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. with doomshift, a controlled version of this shift in doom, we measure what breaks and how much adaptation is needed to repair it. we train three diffusion backbones, initialized from pretrained diffusion image models, on four doom maps and evaluate them on 13 unseen maps. all three preserve their response to controls but fail to reproduce the new scene: scene psnr drops by 2.8-3.3 db and lpips rises by 0.126-0.145 across the three backbones. this consistent gap shows that action-conditioned behavior transfers more reliably than scene appearance, independent of architecture or model scale. yet the lost appearance is relatively cheap to recover: rank-16 adapters trained on only eight episodes with 2% of the original training updates recover 72-76% of the lpips rise and about half of the lost psnr. together, these results suggest that adapting a world model to a new environment may require restoring the scene's appearance rather than relearning the underlying game.">
-            <div class="card-meta-top">
-                <span class="rank-tag">TOP #6</span>
+                <span class="rank-tag">TOP #8</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
                     <span class="score-value">90</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?</h2>
+            <h2 class="paper-title">Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Rohan Nagabhirava, Keerthana Chirumamilla, Changliu Liu</span>
+                <span>🗓️ 2026-12-03</span>
+                <span>✍️ Bofang Jia, Xinyang Song, Runxu He et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#world model</span>
             </div>
             
-            <p class="paper-summary">World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. With DoomShift, a controlled version of this shift in Doom, we measure what breaks and how much adaptation is needed to repair it. We train three diffusion backbones, initialized from pretrained diffusion image models, on four Doom maps and evaluate them on 13 unseen maps. All three preserve their response to controls but fail to reproduce the new scene: scene PSNR drops by 2.8-3.3 dB and LPIPS rises by 0.126-0.145 across the three backbones. This consistent gap shows that action-conditioned behavior transfers more reliably than scene appearance, independent of architecture or model scale. Yet the lost appearance is relatively cheap to recover: rank-16 adapters trained on only eight episodes with 2% of the original training updates recover 72-76% of the LPIPS rise and about half of the lost PSNR. Together, these results suggest that adapting a world model to a new environment may require restoring the scene's appearance rather than relearning the underlying game.</p>
+            <p class="paper-summary">World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04225v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.06153v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.04225v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    arXiv Page &rarr;
-                </a>
-            </div>
-        </article>
-        
-        <article class="paper-card" data-title="compressing a learned quadruped simulator: accuracy over long rollouts and cost on a cpu" data-summary="robots can learn controllers inside a learned simulator, a network run forward on its own predictions (a rollout). compressing it for a robot is usually judged one step ahead, yet a rollout feeds every error back. we compress a recurrent quadruped dynamics model and score each variant, at horizons up to 368 steps, by the share it keeps of the model's advantage over predicting no change. pre-registered tests show that 8-bit dynamic quantization keeps at least 90% of that advantage; whether its damage grows with the horizon is not settled. removing recurrent units and fine-tuning keeps most of the advantage of an equally fine-tuned full-width model at width 192, on the first seed and on two more (a pre-registered replication), and is not settled at width 128. against scratch-trained narrow models it is not settled at width 192; at width 128 the first seed found scratch better and the replication did not settle it. on a 2017 laptop cpu (exploratory), the runtime decides whether 8-bit pays: a full-width one-robot step compiled with torchscript takes 0.75 times as long as in 32-bit; in eager pytorch it is slower. timing followed an idle check, with the processor cooled before each block.">
-            <div class="card-meta-top">
-                <span class="rank-tag">TOP #7</span>
-                <div class="score-badge">
-                    <span class="score-label">Priority Index</span>
-                    <span class="score-value">85</span>
-                </div>
-            </div>
-            
-            <h2 class="paper-title">Compressing a Learned Quadruped Simulator: Accuracy over Long Rollouts and Cost on a CPU</h2>
-            
-            <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Joyjeet Singh</span>
-            </div>
-            
-            <div class="badge-cluster">
-                <span class="badge">#quadruped</span>
-            </div>
-            
-            <p class="paper-summary">Robots can learn controllers inside a learned simulator, a network run forward on its own predictions (a rollout). Compressing it for a robot is usually judged one step ahead, yet a rollout feeds every error back. We compress a recurrent quadruped dynamics model and score each variant, at horizons up to 368 steps, by the share it keeps of the model's advantage over predicting no change. Pre-registered tests show that 8-bit dynamic quantization keeps at least 90% of that advantage; whether its damage grows with the horizon is not settled. Removing recurrent units and fine-tuning keeps most of the advantage of an equally fine-tuned full-width model at width 192, on the first seed and on two more (a pre-registered replication), and is not settled at width 128. Against scratch-trained narrow models it is not settled at width 192; at width 128 the first seed found scratch better and the replication did not settle it. On a 2017 laptop CPU (exploratory), the runtime decides whether 8-bit pays: a full-width one-robot step compiled with TorchScript takes 0.75 times as long as in 32-bit; in eager PyTorch it is slower. Timing followed an idle check, with the processor cooled before each block.</p>
-            
-            <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04208v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                    View PDF
-                </a>
-                <a href="http://arxiv.org/abs/2612.04208v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    arXiv Page &rarr;
-                </a>
-            </div>
-        </article>
-        
-        <article class="paper-card" data-title="beyond rational partners: aligning with human risk-sensitivity in human-autonomy teams" data-summary="human-autonomy teams often rely on human models that treat people as noisy expected-utility maximizers. in risky collaborative settings, however, humans exhibit heterogeneous risk-sensitive preferences that shape both coordination behavior and trust. this paper reports the results of a human-subject study that evaluates adaptation to humans with unknown risk-sensitivity relative to the standard noisy-rationality assumptions. a risk-sensitive theory of mind (rs-tom) framework is implemented to afford such adaptation by integrating cumulative prospect theory (cpt within a multi-agent reinforcement learning paradigm. a mixed-effects human-subject study is conducted to compare rs-tom with a noisy-rational baseline across five layouts in a customized risky overcooked environment. results from 39 participants show that rs-tom produces more positive trust adjustment and higher coordination fluency, particularly for participants with low-to-medium risk propensity. advantages in team performance were found to be heterogeneous across participants, where risk-averse participants gained and (mildly) risk-seeking participants lost reward under rs-tom. the main value of rs-tom therefore lies in process-level outcomes while remaining competitive on reward overall. these findings indicate that modeling human risk-sensitivity can support more trustworthy autonomous partners without sacrificing performance in risky collaborative domains.">
-            <div class="card-meta-top">
-                <span class="rank-tag">TOP #8</span>
-                <div class="score-badge">
-                    <span class="score-label">Priority Index</span>
-                    <span class="score-value">80</span>
-                </div>
-            </div>
-            
-            <h2 class="paper-title">Beyond Rational Partners: Aligning with Human Risk-Sensitivity in Human-Autonomy Teams</h2>
-            
-            <div class="author-row">
-                <span>🗓️ 2026-12-02</span>
-                <span>✍️ Mason O. Smith, Wenlong Zhang</span>
-            </div>
-            
-            <div class="badge-cluster">
-                <span class="badge">#reinforcement learning</span>
-            </div>
-            
-            <p class="paper-summary">Human-autonomy teams often rely on human models that treat people as noisy expected-utility maximizers. In risky collaborative settings, however, humans exhibit heterogeneous risk-sensitive preferences that shape both coordination behavior and trust. This paper reports the results of a human-subject study that evaluates adaptation to humans with unknown risk-sensitivity relative to the standard noisy-rationality assumptions. A Risk-Sensitive Theory of Mind (RS-ToM) framework is implemented to afford such adaptation by integrating Cumulative Prospect Theory (CPT within a multi-agent reinforcement learning paradigm. A mixed-effects human-subject study is conducted to compare RS-ToM with a noisy-rational baseline across five layouts in a customized Risky Overcooked environment. Results from 39 participants show that RS-ToM produces more positive trust adjustment and higher coordination fluency, particularly for participants with low-to-medium risk propensity. Advantages in team performance were found to be heterogeneous across participants, where risk-averse participants gained and (mildly) risk-seeking participants lost reward under RS-ToM. The main value of RS-ToM therefore lies in process-level outcomes while remaining competitive on reward overall. These findings indicate that modeling human risk-sensitivity can support more trustworthy autonomous partners without sacrificing performance in risky collaborative domains.</p>
-            
-            <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.04188v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                    View PDF
-                </a>
-                <a href="http://arxiv.org/abs/2612.04188v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.06153v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
