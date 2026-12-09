@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embodied AI & Robotics Intelligence Digest — December 08, 2026</title>
+    <title>Embodied AI & Robotics Intelligence Digest — December 09, 2026</title>
     <style>
         :root {
             --bg-base: #080c14;
@@ -242,7 +242,7 @@
         <header>
             <span class="pill-brand">Autonomous Research Intelligence</span>
             <h1>Embodied AI & Physical Frontier Briefing</h1>
-            <p class="subtitle">Compiled on December 08, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
+            <p class="subtitle">Compiled on December 09, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
             
             <div class="controls">
                 <input type="text" id="filterInput" class="search-box" placeholder="Filter papers by keywords (e.g. humanoid, tactile, diffusion)...">
@@ -251,71 +251,71 @@
 
         <main id="paperList">
             
-        <article class="paper-card" data-title="humanoid world: a comprehensive benchmark for humanoid loco-manipulation from simulation to the real world" data-summary="humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. to address these challenges, we propose humanoid world, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. specifically, we reconstruct 50 scenes from real-world homes, hotels, restaurants, and offices with lidar and 3d gaussian splatting, and a coding agent builds 1k physically validated assets spanning rigid, articulated, deformable, granular, and liquid interactions. a coding agent also generates demonstrations in these scenes, physically verifying each stage and reusing validated skills across tasks and embodiments. the benchmark provides 100 tasks for multiple humanoids, including 40 foundational interaction, 20 dexterous manipulation, and 40 long-horizon compositional tasks, and supports within-scene, cross-scene, and sim-to-real evaluation. on humanoid world, representative imitation-learning policies, vision-language-action models, and world action models struggle with long-horizon execution and dexterous manipulation and achieve limited success in unseen scenes. on the real unitree g1, policies trained in simulation transfer zero-shot to foundational interaction tasks, whereas long-horizon compositional tasks require few-shot fine-tuning on real demonstrations for deployment.">
+        <article class="paper-card" data-title="vaga: towards scalable subtask supervision for robot foundation models" data-summary="recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (vla) policies. however, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. existing approaches based on vision-language models (vlms) can overlook key events in robot videos, limiting the accuracy of subtask annotations. to address this issue, we propose visual action-grounded subtask annotation (vaga). our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. vaga detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a vlm in aggregating action events into subtasks. experiments on our human-annotated vaga-bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, vla models, and world models. the project page of this work is available at https://hu-zijing.github.io/vaga/">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #1</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">215</span>
+                    <span class="score-value">175</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World</h2>
+            <h2 class="paper-title">VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Kuangji Zuo, Jiaqi Bai, Zhuoyuan Yu et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Zijing Hu, Fengda Zhang, Kesen Zhao et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#humanoid</span><span class="badge">#dexterous manipulation</span><span class="badge">#locomotion</span><span class="badge">#vision-language-action</span><span class="badge">#teleoperation</span>
+                <span class="badge">#world model</span><span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. Specifically, we reconstruct 50 scenes from real-world homes, hotels, restaurants, and offices with LiDAR and 3D Gaussian Splatting, and a coding agent builds 1K physically validated assets spanning rigid, articulated, deformable, granular, and liquid interactions. A coding agent also generates demonstrations in these scenes, physically verifying each stage and reusing validated skills across tasks and embodiments. The benchmark provides 100 tasks for multiple humanoids, including 40 foundational interaction, 20 dexterous manipulation, and 40 long-horizon compositional tasks, and supports within-scene, cross-scene, and sim-to-real evaluation. On Humanoid World, representative imitation-learning policies, vision-language-action models, and world action models struggle with long-horizon execution and dexterous manipulation and achieve limited success in unseen scenes. On the real Unitree G1, policies trained in simulation transfer zero-shot to foundational interaction tasks, whereas long-horizon compositional tasks require few-shot fine-tuning on real demonstrations for deployment.</p>
+            <p class="paper-summary">Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11498v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13611v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11498v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13611v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="learning natural humanoid locomotion across morphologies: from whole-body walking to perceptive stair traversal" data-summary="natural humanoid locomotion requires more than stable velocity tracking: upper-body coordination, energetic efficiency and gait characteristics depend on the robot's morphology, while uneven terrain introduces additional constraints on foot placement. we investigate these aspects through a reinforcement learning framework centered on the booster t1 manipulation variant, whose long, heavy arms differ substantially in proportion from those of humans. a whole-body policy deployed on the t1 reduces mean absolute mechanical power by 41.2% and torque-rate rms by 29.5% relative to the official controller over a three-lap trial. a cost-of-transport study across five humanoids at matched froude numbers reveals distinct emergent arm-swing patterns, suggesting that energy minimization alone does not necessarily yield human-like gaits. we therefore adapt interaction-mesh motion retargeting to non-human proportions and introduce velocity-indexed reference motions from existing and newly recorded data. on the t1, reference guidance yields a less crouched, more symmetric gait on hardware and reaches the observed training-reward plateau in approximately 65% fewer steps. to extend this gait beyond flat ground, we train a perceptive stair policy using a heightmap and rewards inspired by human stepping sub-movements, and blend it with the walking policy. the t1 ascends steps up to 25 cm in simulation, with validation across two physics engines and additional humanoid morphologies. walking policies are validated on physical t1 hardware; stair traversal and the integrated perception pipeline are evaluated in simulation, including replay of real camera data. the results characterize the relationship between morphology, energy-driven gait emergence and motion guidance, and demonstrate a modular route from natural walking to perceptive locomotion.">
+        <article class="paper-card" data-title="vla-hil: hardware-aware closed-loop evaluation of vla policies on embedded platforms" data-summary="vision-language-action (vla) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. however, deploying vla models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task performance. evaluating inference efficiency alone is therefore insufficient to characterize their behavior during robotic execution. we propose vla-hil, a closed-loop hardware-in-the-loop (hil) framework that integrates physical embedded computing hardware with physics-based robotic simulation. the framework enables joint evaluation of inference latency, energy consumption, task success, motion smoothness, and collision occurrence under realistic hardware constraints. we implement vla-hil using nvidia isaac sim and evaluate smolvla on grasping and pushing tasks with an nvidia jetson orin nx, including different cpu-gpu frequency configurations and a high-performance hardware baseline. experimental results demonstrate the importance of jointly evaluating computational efficiency, hardware constraints, and robotic task outcomes when deploying vla policies on embedded platforms. the source code is available at https://anonymous.4open.science/r/vla_hil-4886/">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #2</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">150</span>
+                    <span class="score-value">135</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal</h2>
+            <h2 class="paper-title">VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Duarte Santos, Rita Cunha, Pedro U. Lima</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Chen Wu, Amirhossein Nourian, Yubai Wei et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#humanoid</span><span class="badge">#reinforcement learning</span><span class="badge">#locomotion</span>
+                <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Natural humanoid locomotion requires more than stable velocity tracking: upper-body coordination, energetic efficiency and gait characteristics depend on the robot's morphology, while uneven terrain introduces additional constraints on foot placement. We investigate these aspects through a reinforcement learning framework centered on the Booster T1 manipulation variant, whose long, heavy arms differ substantially in proportion from those of humans. A whole-body policy deployed on the T1 reduces mean absolute mechanical power by 41.2% and torque-rate RMS by 29.5% relative to the official controller over a three-lap trial. A cost-of-transport study across five humanoids at matched Froude numbers reveals distinct emergent arm-swing patterns, suggesting that energy minimization alone does not necessarily yield human-like gaits. We therefore adapt interaction-mesh motion retargeting to non-human proportions and introduce velocity-indexed reference motions from existing and newly recorded data. On the T1, reference guidance yields a less crouched, more symmetric gait on hardware and reaches the observed training-reward plateau in approximately 65% fewer steps. To extend this gait beyond flat ground, we train a perceptive stair policy using a heightmap and rewards inspired by human stepping sub-movements, and blend it with the walking policy. The T1 ascends steps up to 25 cm in simulation, with validation across two physics engines and additional humanoid morphologies. Walking policies are validated on physical T1 hardware; stair traversal and the integrated perception pipeline are evaluated in simulation, including replay of real camera data. The results characterize the relationship between morphology, energy-driven gait emergence and motion guidance, and demonstrate a modular route from natural walking to perceptive locomotion.</p>
+            <p class="paper-summary">Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task performance. Evaluating inference efficiency alone is therefore insufficient to characterize their behavior during robotic execution. We propose VLA-HIL, a closed-loop Hardware-in-the-Loop (HIL) framework that integrates physical embedded computing hardware with physics-based robotic simulation. The framework enables joint evaluation of inference latency, energy consumption, task success, motion smoothness, and collision occurrence under realistic hardware constraints. We implement VLA-HIL using NVIDIA Isaac Sim and evaluate SmolVLA on grasping and pushing tasks with an NVIDIA Jetson Orin NX, including different CPU-GPU frequency configurations and a high-performance hardware baseline. Experimental results demonstrate the importance of jointly evaluating computational efficiency, hardware constraints, and robotic task outcomes when deploying VLA policies on embedded platforms. The source code is available at https://anonymous.4open.science/r/VLA_HIL-4886/</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11355v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13613v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11355v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13613v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="spavla: from explicit 3d spatial understanding to robotic manipulation" data-summary="vision-language-action (vla) models inherit rich semantic knowledge from pretrained vision-language models (vlms), yet developing 3d spatial understanding and using it to guide action generation remain challenging. we propose spavla, a spatially enhanced vla model that connects geometric perception to action generation through explicit, manipulation-relevant 3d spatial understanding. to provide manipulation-relevant spatial supervision, we construct manispatial-565k, a trajectory-aligned 3d spatial question-answering (qa) dataset covering scene-level geometry and target-disambiguating manipulation instructions. complementing this supervision, a 3d-aware module fuses geometric representations into spavla's vlm backbone, while a progressive training strategy aligns the resulting spatial understanding with robotic control. at execution time, the vlm resolves spatial instructions into explicit target- or destination-level answers that directly condition the action expert. to evaluate how well this spatial understanding supports manipulation, we further introduce simplerenv-spatial, a 20-task benchmark for spatial referring and reasoning. spavla achieves 48.6% on mmsi-bench and 95.1% on mindcube, with manipulation success rates of 83.1% on google robot under simplerenv's visual matching and 65.6% on simplerenv-spatial. real-world experiments further demonstrate spatial instruction following under object rearrangement, destination relocation, and illumination changes. spavla also serves as an effective system 1 executor for large-model planners in multi-step manipulation.">
+        <article class="paper-card" data-title="flashrua: fast and safe robot-use agents via action--stop decoupling" data-summary="robot-use agents (ruas) enable coding large language models (llms) to control robots without end-to-end vision-language-action (vla) or world-action model (wam) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is prohibitively slow, whereas packing many steps into one script risks blind overruns when execution deviates midway. we introduce flashrua, a three-role asynchronous function-call architecture that decouples motion execution from visual stopping. while the robot glides along a minimal 3-10 line micro-action, a fast binary quick spotter monitors the live rgb stream solely to issue a 1-token stop() interruption. externalizing termination keeps micro-actions compact and reusable: the slow planner selects existing primitives from a dynamically grown harness toolset, invoking code generation with abstract syntax tree (ast) parameter lifting only when no candidate matches. on all 10 libero_spatial tasks under strictly non-privileged rgb and proprioception using the retained three-primitive library built from an empty vocabulary, flashrua with a local robobrain2.0-7b spotter achieves 60.0% (6/10) success (3.0x step-wise rua) at 3.15x lower wall time (427.0 s vs. 1343.6 s) and zero logged monitor errors.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #3</span>
                 <div class="score-badge">
@@ -324,30 +324,30 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation</h2>
+            <h2 class="paper-title">FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Bin Wang, Xinyi Chen, Mengchen Ma et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Lin Yao</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remain challenging. We propose SpaVLA, a spatially enhanced VLA model that connects geometric perception to action generation through explicit, manipulation-relevant 3D spatial understanding. To provide manipulation-relevant spatial supervision, we construct ManiSpatial-565K, a trajectory-aligned 3D spatial question-answering (QA) dataset covering scene-level geometry and target-disambiguating manipulation instructions. Complementing this supervision, a 3D-aware module fuses geometric representations into SpaVLA's VLM backbone, while a progressive training strategy aligns the resulting spatial understanding with robotic control. At execution time, the VLM resolves spatial instructions into explicit target- or destination-level answers that directly condition the action expert. To evaluate how well this spatial understanding supports manipulation, we further introduce SimplerEnv-Spatial, a 20-task benchmark for spatial referring and reasoning. SpaVLA achieves 48.6% on MMSI-Bench and 95.1% on MindCube, with manipulation success rates of 83.1% on Google Robot under SimplerEnv's Visual Matching and 65.6% on SimplerEnv-Spatial. Real-world experiments further demonstrate spatial instruction following under object rearrangement, destination relocation, and illumination changes. SpaVLA also serves as an effective System 1 executor for large-model planners in multi-step manipulation.</p>
+            <p class="paper-summary">Robot-Use Agents (RUAs) enable coding Large Language Models (LLMs) to control robots without end-to-end Vision-Language-Action (VLA) or World-Action Model (WAM) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is prohibitively slow, whereas packing many steps into one script risks blind overruns when execution deviates midway. We introduce FlashRUA, a three-role asynchronous Function-Call architecture that decouples motion execution from visual stopping. While the robot glides along a minimal 3-10 line micro-action, a fast binary Quick Spotter monitors the live RGB stream solely to issue a 1-token stop() interruption. Externalizing termination keeps micro-actions compact and reusable: the Slow Planner selects existing primitives from a dynamically grown harness toolset, invoking code generation with Abstract Syntax Tree (AST) Parameter Lifting only when no candidate matches. On all 10 libero_spatial tasks under strictly non-privileged RGB and proprioception using the retained three-primitive library built from an empty vocabulary, FlashRUA with a local RoboBrain2.0-7B Spotter achieves 60.0% (6/10) success (3.0x Step-Wise RUA) at 3.15x lower wall time (427.0 s vs. 1343.6 s) and zero logged monitor errors.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11628v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13580v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11628v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13580v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="gear-nav: geometric energy-guided aggregation and refinement for vision-language navigation" data-summary="vision-language-action (vla) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. in-the-wild egocentric videos offer a scalable source of diverse navigation data, but lack action annotations and goal-conditioned trajectory labels. we introduce gear-nav (gear), which adapts a pretrained vla for navigation using these videos without robot demonstrations or planner-generated target paths. offline 3d reconstruction and metric goal localization define an analytic training energy for collision avoidance, clearance, goal reaching, progress, and motion smoothness. for each candidate path, the training oracle differentiates the energy with respect to the waypoints and uses a line search to select the correction step. the action head learns these waypoint updates and applies them repeatedly to refine a sampled initial path. an iterative dataset aggregation procedure collects geometric supervision at model-induced intermediate paths, expanding training coverage throughout trajectory generation. gear distills spatial reasoning from geometric objectives into the action head, enabling deployment from rgb observations and navigation goals without scene reconstruction, distance maps, or energy supervision at inference. across 300 frame--goal pairs from held-out videos, 14 refinement steps reduce median endpoint distance to the goal from 8.87 to 1.26 m. despite training without target trajectories, gear achieves 89.0% goal-reaching success in nvidia isaac sim and 86.7% success without contact or safety intervention in real-world trials. on collision-free trials, gear's mean minimum obstacle clearance exceeds vega's by an average of 6.7 cm across the three real-world scenarios.">
+        <article class="paper-card" data-title="coevodagger: a self-improving agentic dagger framework for robot manipulation" data-summary="pretrained vision-language-action (vla) policies often fail to recover once compounding errors push them into out-of-distribution states. dagger addresses this distribution shift through expert interventions, but online human takeover is hard to scale. replacing humans with agentic teachers in simulation raises two challenges. unlike a human expert, an imperfect teacher makes mistakes during recovery and struggles to adapt across failures with static knowledge. meanwhile, when the teacher takes over the rest of the episode, its programmatic trajectories diverge from the student's pretrained distribution, and fine-tuning on them degrades prior skills. we introduce coevodagger, an agentic dagger framework that addresses both challenges in a single loop, co-evolving the teacher and a standalone student without online human supervision. because recovery involves trial and error, coevodagger builds a reversible exploration tree where the teacher tries repairs, fails, and backtracks. contrasting successful and failed branches from the same simulator snapshot turns these errors into reusable skills and code. to minimize intervention and distribution mismatch, the same tree alternates takeover with reversible handback, returning control to the student once a local failure is fixed and stepping in again only at new failures. successfully recovered trajectories then update the student through agentic, retention-aware fine-tuning. on robocasa365, continual teacher evolution achieves higher correction success on transfer tasks at lower api cost than a static teacher, and the standalone pi0.5 student improves out-of-distribution success on eight target tasks while preserving retention-task performance. in real-world drawer and bowl-stacking tasks trained through digital twins, the coevodagger policy improves end-to-end drawer success and grasp success over a co-trained policy without dagger.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #4</span>
                 <div class="score-badge">
@@ -356,30 +356,30 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation</h2>
+            <h2 class="paper-title">CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Yohan Abeysinghe, Gershom Seneviratne, Jianyu An et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Hangtian Hu, Zhekai Wang, Hongcheng Wang et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navigation data, but lack action annotations and goal-conditioned trajectory labels. We introduce GEAR-Nav (GEAR), which adapts a pretrained VLA for navigation using these videos without robot demonstrations or planner-generated target paths. Offline 3D reconstruction and metric goal localization define an analytic training energy for collision avoidance, clearance, goal reaching, progress, and motion smoothness. For each candidate path, the training oracle differentiates the energy with respect to the waypoints and uses a line search to select the correction step. The action head learns these waypoint updates and applies them repeatedly to refine a sampled initial path. An iterative dataset aggregation procedure collects geometric supervision at model-induced intermediate paths, expanding training coverage throughout trajectory generation. GEAR distills spatial reasoning from geometric objectives into the action head, enabling deployment from RGB observations and navigation goals without scene reconstruction, distance maps, or energy supervision at inference. Across 300 frame--goal pairs from held-out videos, 14 refinement steps reduce median endpoint distance to the goal from 8.87 to 1.26 m. Despite training without target trajectories, GEAR achieves 89.0% goal-reaching success in NVIDIA Isaac Sim and 86.7% success without contact or safety intervention in real-world trials. On collision-free trials, GEAR's mean minimum obstacle clearance exceeds VEGA's by an average of 6.7 cm across the three real-world scenarios.</p>
+            <p class="paper-summary">Pretrained vision-language-action (VLA) policies often fail to recover once compounding errors push them into out-of-distribution states. DAgger addresses this distribution shift through expert interventions, but online human takeover is hard to scale. Replacing humans with agentic teachers in simulation raises two challenges. Unlike a human expert, an imperfect teacher makes mistakes during recovery and struggles to adapt across failures with static knowledge. Meanwhile, when the teacher takes over the rest of the episode, its programmatic trajectories diverge from the student's pretrained distribution, and fine-tuning on them degrades prior skills. We introduce CoEvoDAgger, an agentic DAgger framework that addresses both challenges in a single loop, co-evolving the teacher and a standalone student without online human supervision. Because recovery involves trial and error, CoEvoDAgger builds a reversible exploration tree where the teacher tries repairs, fails, and backtracks. Contrasting successful and failed branches from the same simulator snapshot turns these errors into reusable skills and code. To minimize intervention and distribution mismatch, the same tree alternates takeover with reversible handback, returning control to the student once a local failure is fixed and stepping in again only at new failures. Successfully recovered trajectories then update the student through agentic, retention-aware fine-tuning. On RoboCasa365, continual teacher evolution achieves higher correction success on transfer tasks at lower API cost than a static teacher, and the standalone pi0.5 student improves out-of-distribution success on eight target tasks while preserving retention-task performance. In real-world drawer and bowl-stacking tasks trained through digital twins, the CoEvoDAgger policy improves end-to-end drawer success and grasp success over a co-trained policy without DAgger.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11564v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13474v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11564v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13474v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="from hesitation to decision: guiding robotic actions through introspective attention dynamics" data-summary="pre-trained vision-language-action (vla) models contain rich deliberative signals, yet standard inference overlooks the dynamic attention patterns that reflect their internal cross-modal reasoning process. we propose introspective attention guidance (iag), a training-free inference-time approach that unlocks these latent signals by transforming attention uncertainty into structured guidance for action refinement. we extensively evaluate iag across diverse vla architectures, including autoregressive and diffusion-based models, on 19 simulated and real-world robotic tasks. crucially, both quantitative and qualitative analyses demonstrate that the improvements arise from enhanced language-action grounding enabled by iag, rather than generic inference-time regularization. our code is publicly available at https://github.com/victor287-gif/iag.">
+        <article class="paper-card" data-title="prototypebench: real-world robot evaluation with reproducible scenes, automated scene switching, and process understanding" data-summary="reliable real-world benchmarking of vision-language-action (vla) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. we present prototypebench (pbench), a manipulation benchmarking platform integrating modular 3d-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. pbench-vla spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. evaluating five vla policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. across 675 multi-seed trials in corresponding mujoco scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. pbench-vlm evaluates whether vision-language models (vlms) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. on fixed-evidence benchmarks, one-shot qwen3.8-27b achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal iou 0.5, with zero dangerous-event recovery. together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #5</span>
                 <div class="score-badge">
@@ -388,94 +388,94 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics</h2>
+            <h2 class="paper-title">PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Yanzhuo Fu, Yilin Gao, Xinyi Liu et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Guoyang Xia, Kun Peng, Zeyu Liao et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Pre-trained vision-language-action (VLA) models contain rich deliberative signals, yet standard inference overlooks the dynamic attention patterns that reflect their internal cross-modal reasoning process. We propose Introspective Attention Guidance (IAG), a training-free inference-time approach that unlocks these latent signals by transforming attention uncertainty into structured guidance for action refinement. We extensively evaluate IAG across diverse VLA architectures, including autoregressive and diffusion-based models, on 19 simulated and real-world robotic tasks. Crucially, both quantitative and qualitative analyses demonstrate that the improvements arise from enhanced language-action grounding enabled by IAG, rather than generic inference-time regularization. Our code is publicly available at https://github.com/Victor287-gif/IAG.</p>
+            <p class="paper-summary">Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. PBench-VLA spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. Evaluating five VLA policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. Across 675 multi-seed trials in corresponding MuJoCo scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. PBench-VLM evaluates whether vision-language models (VLMs) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. On fixed-evidence benchmarks, one-shot Qwen3.8-27B achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal IoU 0.5, with zero dangerous-event recovery. Together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11385v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13404v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11385v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13404v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="contactforge: amortizing dexterous skill learning via a shared contact-centric world model" data-summary="learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. however, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. motivated by this insight, we propose contactforge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. by explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. this design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that contactforge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. these results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.">
+        <article class="paper-card" data-title="a non-visual, ego-centric predictive world model for robocup soccer games" data-summary="robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. in this work, we present a small predictive world model that works on cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. we apply this model to the domain of robocup humanoid soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. we perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #6</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">90</span>
+                    <span class="score-value">135</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model</h2>
+            <h2 class="paper-title">A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Lifang Liang, Leiyao Cui, Lecheng Ruan et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Francesco Petri, Charlotte Primiceri, Emanuele Musumeci et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#world model</span>
+                <span class="badge">#humanoid</span><span class="badge">#world model</span>
             </div>
             
-            <p class="paper-summary">Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.</p>
+            <p class="paper-summary">Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11705v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13376v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11705v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13376v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="uniwave: unifying world as video for embodied intelligence" data-summary="world action models (wams) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. however, the representation gap between video and robot actions often requires additional inverse dynamics models (idms) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. however, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3d actions, limiting their generality across different robotic settings. moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. in this paper, we present uniwave (unifying world as video for embodied intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. other input modalities, such as point maps, can also be directly incorporated into our framework in video form. uniwave also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.">
+        <article class="paper-card" data-title="adaptive behavioral foundation models: continual training from reward-free experience" data-summary="behavioral foundation models (bfms) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. however, this policy can fail when test-time dynamics differ from those seen during pretraining. memory-based approaches address this mismatch through in-context learning without updating model parameters. we study reward-free continual training for adaptation to unseen dynamics within a limited online interaction budget. we introduce adabfm, which frames pretraining as learning an adaptive prior distribution over test-time dynamics. at test time, it adapts this prior through continual fine-tuning on reward-free online experience. the zero-shot policy is conditioned on causal memory and a belief over successor ensemble members, allowing it to adapt as evidence accumulates, while predicted reductions in successor-belief entropy guide the collection of task-compatible experience for continual training. we evaluate adabfm across 38 navigation, locomotion, and manipulation configurations under unseen dynamics, including humanoid motion tracking and continually changing pointmaze dynamics. adabfm or its variant without explicit context learning achieves the highest mean performance in 28/38 configurations in the zero-shot setting and 30/38 after reward-free continual training.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #7</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">90</span>
+                    <span class="score-value">120</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">UniWAVE: Unifying World as Video for Embodied Intelligence</h2>
+            <h2 class="paper-title">Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Yikun Miao, Hongrui Yin, Zhiming Liu et al.</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#world model</span>
+                <span class="badge">#humanoid</span><span class="badge">#locomotion</span>
             </div>
             
-            <p class="paper-summary">World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.</p>
+            <p class="paper-summary">Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics differ from those seen during pretraining. Memory-based approaches address this mismatch through in-context learning without updating model parameters. We study reward-free continual training for adaptation to unseen dynamics within a limited online interaction budget. We introduce AdaBFM, which frames pretraining as learning an adaptive prior distribution over test-time dynamics. At test time, it adapts this prior through continual fine-tuning on reward-free online experience. The zero-shot policy is conditioned on causal memory and a belief over successor ensemble members, allowing it to adapt as evidence accumulates, while predicted reductions in successor-belief entropy guide the collection of task-compatible experience for continual training. We evaluate AdaBFM across 38 navigation, locomotion, and manipulation configurations under unseen dynamics, including humanoid motion tracking and continually changing PointMaze dynamics. AdaBFM or its variant without explicit context learning achieves the highest mean performance in 28/38 configurations in the zero-shot setting and 30/38 after reward-free continual training.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11656v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13513v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11656v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13513v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="short hops, long plans: training-free long-horizon planning with jepa world models" data-summary="jepa world models plan well from pixels at the short horizon of their benchmarks. we reproduce hamiltonian jepa and find its success on pusht drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. the simulator reveals two failures. with the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. in our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. we therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. the latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (tworoom) and favour routes that keep switching episodes (pusht). without additional training, the planner raises hamjepa's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. it also improves tworoom and transfers with the same settings to lewm and sub-jepa.">
+        <article class="paper-card" data-title="controlling robot behavior at inference time: weights-based sae steering in vision language action models" data-summary="vision language action (vla) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in llms and vlms) despite the direct physical consequences of failures. furthermore, the scarcity of robotics data constrains conventional interpretability methods. we address both challenges via inference-time steering. we apply a sparse autoencoder (sae) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. using openvla-libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. our proposed sae based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on libero-10 for the concept "fast". our work establishes the effectiveness of sae-based weight-space steering framework for vla models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. code: https://github.com/sweta-98/rsai_vla_interp">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #8</span>
                 <div class="score-badge">
@@ -484,24 +484,24 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models</h2>
+            <h2 class="paper-title">Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-07</span>
-                <span>✍️ Tal Oved, Lior Wolf</span>
+                <span>🗓️ 2026-12-08</span>
+                <span>✍️ Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#world model</span>
+                <span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.</p>
+            <p class="paper-summary">Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept "fast". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.11606v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.13645v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.11606v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.13645v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
