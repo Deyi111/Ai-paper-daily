@@ -1,61 +1,61 @@
-# 🤖 Embodied AI & Robotics Frontier Briefing (2026-12-13)
+# 🤖 Embodied AI & Robotics Frontier Briefing (2026-12-14)
 
 > *Automated Intelligence Briefing generated via custom ETL scoring pipeline. Prioritizes foundation models, manipulation, locomotion, and physical AI systems.*
 
 ---
 
-### Top 1: Real-Time VLAs with World Model Foresight
-- **Priority Score**: `175 pts` | **Published**: `2026-12-10`
-- **Focus Tracks**: `#world model` `#vision-language-action` `#vla`
-- **Key Authors**: Kangye Ji, Lei Bai, Huanan Liu et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.17132v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.17132v1)
+### Top 1: Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems
+- **Priority Score**: `140 pts` | **Published**: `2026-12-11`
+- **Focus Tracks**: `#bipedal` `#reinforcement learning` `#locomotion`
+- **Key Authors**: Harsha Karunanayaka, Mohammad H. Mahoor, Matt H. Gordon
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.18815v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.18815v1)
 
 **Executive Abstract**:
-> The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.
+> Achieving stable bipedal locomotion in the frontal plane at low stride frequencies remains challenging, particularly as the complexity of the model increases. We introduce a reinforcement learning (RL) framework for shaping swing leg length trajectories in actuated spring loaded inverted pendulum (ASLIP) models without reference gaits, while lateral foot placement remains governed by a Raibert style controller. At the evaluated stride duration of T = 0.5 s, the learned policies achieved fall free locomotion in all model configurations and reduced the impact forces associated with leg mass. The fixed hip model also exhibited a characteristic double hump ground reaction force profile consistent with human walking. Despite being trained without external disturbances, the learned policies exhibited inherent robustness to lateral perturbations, particularly for the actuated hip model with a lumped shank mass. Finally, a comparison with fixed trajectories optimized using the Covariance Matrix Adaptation Evolution Strategy (CMA-ES) showed that RL achieved a higher mean reward per step for the actuated hip models, while CMA-ES did not find a stable solution for the fixed hip model. These results highlight the benefit of state dependent trajectory adaptation over fixed trajectory optimization.
 
 ---
 
-### Top 2: DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
-- **Priority Score**: `165 pts` | **Published**: `2026-12-10`
-- **Focus Tracks**: `#reinforcement learning` `#vision-language-action` `#vla`
-- **Key Authors**: Diyuan Hou, Yifan Tang, Zhicheng Li et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.17024v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.17024v1)
+### Top 2: Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+- **Priority Score**: `140 pts` | **Published**: `2026-12-11`
+- **Focus Tracks**: `#humanoid` `#vision-language-action`
+- **Key Authors**: Thinker Team, Peng Gao, Jichao Jiao et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.18668v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.18668v1)
 
 **Executive Abstract**:
-> Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\%$ student SSR, compared with $64.50\%$ for uniform sampling, while attaining an $81.00\%$ task success rate.
+> Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.
 
 ---
 
-### Top 3: Model-Based Reinforcement Learning Through Hybrid Transitions
-- **Priority Score**: `160 pts` | **Published**: `2026-12-10`
-- **Focus Tracks**: `#humanoid` `#quadruped` `#reinforcement learning`
-- **Key Authors**: Noam Smilovich, Daniel Polani, Stas Tiomkin
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.17195v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.17195v1)
-
-**Executive Abstract**:
-> First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app
-
----
-
-### Top 4: CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
-- **Priority Score**: `135 pts` | **Published**: `2026-12-10`
-- **Focus Tracks**: `#humanoid` `#world model`
-- **Key Authors**: Gaoxiang Zhao, Geng Chen, Lingjie Liu
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.17317v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.17317v1)
-
-**Executive Abstract**:
-> Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.
-
----
-
-### Top 5: Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation
-- **Priority Score**: `135 pts` | **Published**: `2026-12-10`
+### Top 3: PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+- **Priority Score**: `135 pts` | **Published**: `2026-12-11`
 - **Focus Tracks**: `#vision-language-action` `#vla`
-- **Key Authors**: Le Liu, Yuhang Yang, Xuan Gao et al.
-- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.17206v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.17206v1)
+- **Key Authors**: Sara Pieri, Paul Pacaud, Josef Sivic et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.19034v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.19034v1)
 
 **Executive Abstract**:
-> Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.
+> Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.
+
+---
+
+### Top 4: Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
+- **Priority Score**: `95 pts` | **Published**: `2026-12-11`
+- **Focus Tracks**: `#vision-language-action`
+- **Key Authors**: Juncheng Mu, Chengyu Bai, Longfei Li et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.19032v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.19032v1)
+
+**Executive Abstract**:
+> Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.
+
+---
+
+### Top 5: PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
+- **Priority Score**: `95 pts` | **Published**: `2026-12-11`
+- **Focus Tracks**: `#humanoid`
+- **Key Authors**: Seokju Lee, Jeongtae Lee, Jeonghyeok Lim et al.
+- **Direct Access**: [arXiv Abstract](http://arxiv.org/abs/2612.18951v1) | [PDF Fulltext](http://arxiv.org/pdf/2612.18951v1)
+
+**Executive Abstract**:
+> Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. PINE generates independent collocation points from a robot model and learns state corrections by enforcing IMU kinematic consistency and physical contact constraints. During inference, PINE combines analytical IMU propagation with learned corrections to recursively estimate the robot's orientation, velocity, and position using only IMU and joint sensor measurements. On 26 real-world Unitree G1 recordings, PINE achieves a mean absolute trajectory error of 1.09 m and a rotation error of 3.6$^\circ$, reducing trajectory error by 49\% compared with the best-performing prior method. On three unseen simulation tasks, PINE achieves mean position and velocity errors of 0.083 m and 0.056 m/s, respectively, outperforming the evaluated baselines on both metrics. These results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories.
 
 ---
 
