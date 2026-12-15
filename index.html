@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embodied AI & Robotics Intelligence Digest — December 14, 2026</title>
+    <title>Embodied AI & Robotics Intelligence Digest — December 15, 2026</title>
     <style>
         :root {
             --bg-base: #080c14;
@@ -242,7 +242,7 @@
         <header>
             <span class="pill-brand">Autonomous Research Intelligence</span>
             <h1>Embodied AI & Physical Frontier Briefing</h1>
-            <p class="subtitle">Compiled on December 14, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
+            <p class="subtitle">Compiled on December 15, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
             
             <div class="controls">
                 <input type="text" id="filterInput" class="search-box" placeholder="Filter papers by keywords (e.g. humanoid, tactile, diffusion)...">
@@ -251,71 +251,71 @@
 
         <main id="paperList">
             
-        <article class="paper-card" data-title="reinforcement learning of reduced-order models for frontal-plane stability of bipedal systems" data-summary="achieving stable bipedal locomotion in the frontal plane at low stride frequencies remains challenging, particularly as the complexity of the model increases. we introduce a reinforcement learning (rl) framework for shaping swing leg length trajectories in actuated spring loaded inverted pendulum (aslip) models without reference gaits, while lateral foot placement remains governed by a raibert style controller. at the evaluated stride duration of t = 0.5 s, the learned policies achieved fall free locomotion in all model configurations and reduced the impact forces associated with leg mass. the fixed hip model also exhibited a characteristic double hump ground reaction force profile consistent with human walking. despite being trained without external disturbances, the learned policies exhibited inherent robustness to lateral perturbations, particularly for the actuated hip model with a lumped shank mass. finally, a comparison with fixed trajectories optimized using the covariance matrix adaptation evolution strategy (cma-es) showed that rl achieved a higher mean reward per step for the actuated hip models, while cma-es did not find a stable solution for the fixed hip model. these results highlight the benefit of state dependent trajectory adaptation over fixed trajectory optimization.">
+        <article class="paper-card" data-title="supersafe: safe humanoid whole-body control via constrained reinforcement learning" data-summary="general and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. in this work, we present supersafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. supersafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. in the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. the budget specifies how much tracking performance may be sacrificed to ensure safety. in the outer problem, we search for the optimal budget. our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. the demos are at https://supersafe-humanoid.github.io/">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #1</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">140</span>
+                    <span class="score-value">165</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems</h2>
+            <h2 class="paper-title">SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Harsha Karunanayaka, Mohammad H. Mahoor, Matt H. Gordon</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#bipedal</span><span class="badge">#reinforcement learning</span><span class="badge">#locomotion</span>
+                <span class="badge">#humanoid</span><span class="badge">#world model</span><span class="badge">#reinforcement learning</span>
             </div>
             
-            <p class="paper-summary">Achieving stable bipedal locomotion in the frontal plane at low stride frequencies remains challenging, particularly as the complexity of the model increases. We introduce a reinforcement learning (RL) framework for shaping swing leg length trajectories in actuated spring loaded inverted pendulum (ASLIP) models without reference gaits, while lateral foot placement remains governed by a Raibert style controller. At the evaluated stride duration of T = 0.5 s, the learned policies achieved fall free locomotion in all model configurations and reduced the impact forces associated with leg mass. The fixed hip model also exhibited a characteristic double hump ground reaction force profile consistent with human walking. Despite being trained without external disturbances, the learned policies exhibited inherent robustness to lateral perturbations, particularly for the actuated hip model with a lumped shank mass. Finally, a comparison with fixed trajectories optimized using the Covariance Matrix Adaptation Evolution Strategy (CMA-ES) showed that RL achieved a higher mean reward per step for the actuated hip models, while CMA-ES did not find a stable solution for the fixed hip model. These results highlight the benefit of state dependent trajectory adaptation over fixed trajectory optimization.</p>
+            <p class="paper-summary">General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18815v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22962v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18815v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22962v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="thinker-rsi: a self-improving agentic harness for humanoid robot" data-summary="building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. we introduce thinker-rsi, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {thinker-rsi adopts a three-system architecture, integrating a reasoning agent (s2), a heterogeneous skill library (s1), and a real-time control system (s0). by combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, thinker-rsi enables predictive action review, geometry-grounded motion planning, and closed-loop execution. at its core is a dual-loop recursive self-improvement mechanism: harness rsi refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while policy rsi improves the underlying models through learning from execution feedback. we evaluate thinker-rsi across multiple simulation benchmarks, including robodojo, robocoliseum, and dexjoco, as well as real-world tasks on the ubtech humanoid robot. our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.">
+        <article class="paper-card" data-title="atomharness: atomic-level harnessing for efficient agentic robots" data-summary="agentic robots have rapidly gained traction in robot manipulation. an llm agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (vla) as one more primitive. such systems are robust where end-to-end policies are not. however, this robustness comes from calling the llm at every step, which makes them expensive and slow. we ask whether the llm is actually needed at every step. to answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. we find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the vla have different strengths across atom types. based on this finding, we propose atomharness, an agentic robot organized around atoms instead of per-step llm calls. an llm planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen vla according to their strengths, and an llm agent is invoked only to recover from failures. without task memory or fine-tuning, atomharness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on libero-pro and 15.8 points on robotwin 2.0, and matches harness vla on libero-pro with one seventh of the llm calls and about 80 times fewer input tokens.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #2</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">140</span>
+                    <span class="score-value">135</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot</h2>
+            <h2 class="paper-title">AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Thinker Team, Peng Gao, Jichao Jiao et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Wenrui Bao, Anh Dao, Chetan Choudhary et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#humanoid</span><span class="badge">#vision-language-action</span>
+                <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.</p>
+            <p class="paper-summary">Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18668v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22959v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18668v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22959v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="plami: efficient robot agents for long-horizon manipulation" data-summary="vision-language-action models (vlas) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. general-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. we introduce plami, an agentic framework that plans, monitors, and intervenes with a frozen vla policy. it delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. when execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. this enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. all decisions rely solely on robot-accessible information, without privileged environment state or task success signals. we evaluate plami on robocasa365, robovolo, and a real ur5 robot. our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. on robocasa365, plami improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.">
+        <article class="paper-card" data-title="don't retrain, re-frame: kinematic re-anchoring as a geometric interface for spatial generalization of frozen vlas" data-summary="dual-system robot architectures pair a slow planner (system 2) that knows what to manipulate and where it is with a fast vision-language-action (vla) policy (system 1) that knows how. vlas fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. we propose a geometric interface. once per episode, system 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. system 1 is the frozen vla inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. the interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. on libero-pro's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (llm). under the official libero-pro position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-dof arm, with such views, they raise a single-position smolvla from 26 to 235 of 256. offset errors of 5 mm caused no measurable loss. on an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its llm cost. geometric messages are a training-free first tier for frozen vlas, to try before step-by-step planning.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #3</span>
                 <div class="score-badge">
@@ -324,94 +324,94 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</h2>
+            <h2 class="paper-title">Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Sara Pieri, Paul Pacaud, Josef Sivic et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Wenxuan Hu, Zhiguo Zeng</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.</p>
+            <p class="paper-summary">Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.19034v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22954v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.19034v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22954v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="visual thought action model: grounding video foundation models for generalizable robot manipulation" data-summary="powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. yet visual instruction following does not directly translate into effective closed-loop robot control. we introduce visual thought action (vta), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. vta organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. an inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. this design decouples the semantic horizon of visual planning from the frequency of physical execution. with only approximately 20 hours of target-embodiment adaptation data, the minimax h3 video expert achieves 88.13% visual instruction following on robodojo-open. vta achieves 83.8% success on robotwin clean2random and 81% across five unseen real-world tasks without task-specific fine-tuning. compared with gpt-6 astra direct control, vta achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. these results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.">
+        <article class="paper-card" data-title="direct text-driven humanoid control as motion diffusion" data-summary="text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. we eliminate the separate tracking policy with direct, training a direct text-driven humanoid controller in motion space as a motion diffusion model. combining a denoising transformer, a closed-loop proprioceptive action head, and a supermimic-style differentiable world model into one composite denoiser allows closed-loop actions to be learned implicitly without tracking teachers or action demonstrations. operating in motion space further unlocks training and post-training in a pretrained motion representation space: frozen text-to-motion retrieval (tmr) perceptual and text-alignment supervision accelerates convergence by 3x in motion quality (fid) and over 5x in text alignment, while extending representation distribution matching (rdm) to the motion domain enables teacher-free post-training for direct one-step generation from text. in practice, direct cuts training compute by over 1,000x relative to two-stage pipelines while supporting both fast generation and zero-shot tracking. on bones-seed, one-step direct substantially outperforms uniphys and surpasses kimodo + sonic across train-only (156.6 vs. 205.4 fid; 72.7% vs. 58.5% whole-set r@3) and held-out evaluators (92.0% vs. 88.3% full-data and 87.3% vs. 86.2% test-only r@3). direct also deploys zero-shot on a real unitree g1 and extends to the physics-based soma character, while the zero-noise base model achieves 99.3% zero-shot tracking success with lower local pose error than sonic (21.0 vs. 28.7 mm mpjpe).">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #4</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">95</span>
+                    <span class="score-value">135</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation</h2>
+            <h2 class="paper-title">Direct Text-Driven Humanoid Control as Motion Diffusion</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Juncheng Mu, Chengyu Bai, Longfei Li et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Zichong Meng, Zeyu Han, Huaizu Jiang</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#vision-language-action</span>
+                <span class="badge">#humanoid</span><span class="badge">#world model</span>
             </div>
             
-            <p class="paper-summary">Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.</p>
+            <p class="paper-summary">Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate the separate tracking policy with DIRECT, training a direct text-driven humanoid controller in motion space as a motion diffusion model. Combining a denoising Transformer, a closed-loop proprioceptive action head, and a SuperMimic-style differentiable world model into one composite denoiser allows closed-loop actions to be learned implicitly without tracking teachers or action demonstrations. Operating in motion space further unlocks training and post-training in a pretrained motion representation space: frozen text-to-motion retrieval (TMR) perceptual and text-alignment supervision accelerates convergence by 3x in motion quality (FID) and over 5x in text alignment, while extending Representation Distribution Matching (RDM) to the motion domain enables teacher-free post-training for direct one-step generation from text. In practice, DIRECT cuts training compute by over 1,000x relative to two-stage pipelines while supporting both fast generation and zero-shot tracking. On BONES-SEED, one-step DIRECT substantially outperforms UniPhys and surpasses KIMODO + SONIC across train-only (156.6 vs. 205.4 FID; 72.7% vs. 58.5% whole-set R@3) and held-out evaluators (92.0% vs. 88.3% full-data and 87.3% vs. 86.2% test-only R@3). DIRECT also deploys zero-shot on a real Unitree G1 and extends to the physics-based SOMA character, while the zero-noise base model achieves 99.3% zero-shot tracking success with lower local pose error than SONIC (21.0 vs. 28.7 mm MPJPE).</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.19032v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22772v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.19032v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22772v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="pine: learning humanoid state estimation from collocation points under physical constraints" data-summary="estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. to eliminate this dependency, we propose pine (physics-informed neural estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. pine generates independent collocation points from a robot model and learns state corrections by enforcing imu kinematic consistency and physical contact constraints. during inference, pine combines analytical imu propagation with learned corrections to recursively estimate the robot's orientation, velocity, and position using only imu and joint sensor measurements. on 26 real-world unitree g1 recordings, pine achieves a mean absolute trajectory error of 1.09 m and a rotation error of 3.6$^\circ$, reducing trajectory error by 49\% compared with the best-performing prior method. on three unseen simulation tasks, pine achieves mean position and velocity errors of 0.083 m and 0.056 m/s, respectively, outperforming the evaluated baselines on both metrics. these results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories.">
+        <article class="paper-card" data-title="impress: imitation learning from vr human demonstrations via contact pressure-guided retargeting" data-summary="dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. we present impress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (vr) human demonstrations. first, the impress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting the hands or objects. the resulting impress dataset contains 7,100 demonstrations of 71 contact-rich manipulation tasks. each demonstration records hand-object and, where present, object-object contact pressure, and can be replayed directly in simulation. second, the impress retargeting pipeline uses the recorded pressure to guide where each robot makes contact during model predictive path integral (mppi) control, without requiring correspondence between human and robot hand parts. across eight tasks and three robot end effectors, it achieves a success rate of 72.4% compared with 32.0% for the strongest baseline and leads on every task-embodiment pair. third, the impress policy learning pipeline trains diffusion policies on the retargeted trajectories and fine-tunes them with reinforcement learning, using a reward that preserves the robot's contacts from its own successful executions. on unseen object configurations, contact-guided reinforcement learning improves average success from 32.9% with behavior cloning to 55.7%, versus 52.1% for motion-guided rl, with higher average success on all tasks. project videos are at https://vr-impress.github.io/.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #5</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">95</span>
+                    <span class="score-value">110</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints</h2>
+            <h2 class="paper-title">ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Seokju Lee, Jeongtae Lee, Jeonghyeok Lim et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Yuemin Mao, Richard Xu, Uksang Yoo et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#humanoid</span>
+                <span class="badge">#reinforcement learning</span><span class="badge">#dexterous manipulation</span>
             </div>
             
-            <p class="paper-summary">Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. PINE generates independent collocation points from a robot model and learns state corrections by enforcing IMU kinematic consistency and physical contact constraints. During inference, PINE combines analytical IMU propagation with learned corrections to recursively estimate the robot's orientation, velocity, and position using only IMU and joint sensor measurements. On 26 real-world Unitree G1 recordings, PINE achieves a mean absolute trajectory error of 1.09 m and a rotation error of 3.6$^\circ$, reducing trajectory error by 49\% compared with the best-performing prior method. On three unseen simulation tasks, PINE achieves mean position and velocity errors of 0.083 m and 0.056 m/s, respectively, outperforming the evaluated baselines on both metrics. These results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories.</p>
+            <p class="paper-summary">Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (VR) human demonstrations. First, the ImPress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting the hands or objects. The resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich manipulation tasks. Each demonstration records hand-object and, where present, object-object contact pressure, and can be replayed directly in simulation. Second, the ImPress retargeting pipeline uses the recorded pressure to guide where each robot makes contact during model predictive path integral (MPPI) control, without requiring correspondence between human and robot hand parts. Across eight tasks and three robot end effectors, it achieves a success rate of 72.4% compared with 32.0% for the strongest baseline and leads on every task-embodiment pair. Third, the ImPress policy learning pipeline trains diffusion policies on the retargeted trajectories and fine-tunes them with reinforcement learning, using a reward that preserves the robot's contacts from its own successful executions. On unseen object configurations, contact-guided reinforcement learning improves average success from 32.9% with behavior cloning to 55.7%, versus 52.1% for motion-guided RL, with higher average success on all tasks. Project videos are at https://vr-impress.github.io/.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18951v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22931v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18951v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22931v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="dexanchor: relation-space retargeting for body-referenced geometry on dexterous humanoids" data-summary="humanoid motion retargeting often tracks independently mapped body landmarks. this representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. for instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. we present dexanchor, a video-to-robot system built around a relation-space retargeter that preserves these interactions across embodiments. the retargeter transfers semantic surface anchors from a parametric human model to the robot's own surface geometry. it then maps distances between anchor pairs so that contact is preserved while larger separations scale with reach. a sparse whole-trajectory optimization uses these relational targets to generate smooth motions while accounting for joint limits and self-collision. dexanchor combines this with fused body and hand reconstruction from monocular video and a gloss-conditioned policy covering 5,348 signs, and we demonstrate execution on a physical humanoid. compared to prior baselines, dexanchor reaches 77% of the labeled body contacts against 50%, with contact error 41 to 60% lower in every relation class, while matching them on standard whole-body metrics. we further demonstrate the applicability of the same retargeting formulation to conversational co-speech gestures and two additional humanoid embodiments. additional material can be found at: https://leggedrobotics.github.io/dexanchor/">
+        <article class="paper-card" data-title="playing to their strengths: matching task objectives to humanoid motion-tracker capabilities" data-summary="long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. many pretrained motion trackers exist, but each excels at only some. we introduce matcha, a scheduler that takes the best of existing trackers to finish a task as the user wants. a user or an llm agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. because handovers between trackers succeed only from suitable states and disturbances can leave the robot behind its reference, matcha learns to pick, from the robot's state, which frozen tracker to run and where in the reference to start, rewinding it when the robot lags. on long tasks from clips unused in matcha's training, it completes 84.1% in isaacsim and 68.5% in mujoco, 37.6 and 27.7 points above the strongest single tracker, and exceeds three adapted scheduling methods and a hand-written switch told where each activity begins. an llm agent completes more tasks by stating weights than by picking trackers. on tabletop hand motion in simulation and on a real unitree g1, the weights steer tracker selection and trade wrist against world-frame accuracy. rewinding raises completion under strong backward pushes for all six training seeds. on the real g1, matcha completes 28 of 30 online runs, against 14 for the hand-written switch.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #6</span>
                 <div class="score-badge">
@@ -420,30 +420,30 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids</h2>
+            <h2 class="paper-title">Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Gilbert Tanner, Matthias Heyrman, Mayank Mittal et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Xialin He, Runpei Dong, Wentao Ni et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#humanoid</span>
             </div>
             
-            <p class="paper-summary">Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present DexAnchor, a video-to-robot system built around a relation-space retargeter that preserves these interactions across embodiments. The retargeter transfers semantic surface anchors from a parametric human model to the robot's own surface geometry. It then maps distances between anchor pairs so that contact is preserved while larger separations scale with reach. A sparse whole-trajectory optimization uses these relational targets to generate smooth motions while accounting for joint limits and self-collision. DexAnchor combines this with fused body and hand reconstruction from monocular video and a gloss-conditioned policy covering 5,348 signs, and we demonstrate execution on a physical humanoid. Compared to prior baselines, DexAnchor reaches 77% of the labeled body contacts against 50%, with contact error 41 to 60% lower in every relation class, while matching them on standard whole-body metrics. We further demonstrate the applicability of the same retargeting formulation to conversational co-speech gestures and two additional humanoid embodiments. Additional material can be found at: https://leggedrobotics.github.io/dexanchor/</p>
+            <p class="paper-summary">Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some. We introduce MATCHA, a scheduler that takes the best of existing trackers to finish a task as the user wants. A user or an LLM agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. Because handovers between trackers succeed only from suitable states and disturbances can leave the robot behind its reference, MATCHA learns to pick, from the robot's state, which frozen tracker to run and where in the reference to start, rewinding it when the robot lags. On long tasks from clips unused in MATCHA's training, it completes 84.1% in IsaacSim and 68.5% in MuJoCo, 37.6 and 27.7 points above the strongest single tracker, and exceeds three adapted scheduling methods and a hand-written switch told where each activity begins. An LLM agent completes more tasks by stating weights than by picking trackers. On tabletop hand motion in simulation and on a real Unitree G1, the weights steer tracker selection and trade wrist against world-frame accuracy. Rewinding raises completion under strong backward pushes for all six training seeds. On the real G1, MATCHA completes 28 of 30 online runs, against 14 for the hand-written switch.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18819v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22832v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18819v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22832v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="dynamic whole-body optimization for humanoid heavy lifting: real-time control and dynamic retargeting" data-summary="dynamic manipulation of heavy payloads presents a significant challenge for humanoid robots. the large inertia of the object can substantially affect the robot's dynamics and makes it difficult to ensure stability while simultaneously satisfying physical constraints. using a whole-body model rather than a reduced model during motion planning can greatly improve the solution, but this is difficult because of its high computational demands. in this work, we present a payload-aware extension to a whole-body model predictive control (mpc) pipeline that represents the manipulated object explicitly as a coupled second body rather than lumping the payload into the robot as added mass or treating it as an external disturbance. we demonstrate the dash humanoid dynamically lifting a barbell equivalent to 29% of the robot's mass using this framework at computation times suitable for real-time control. explicit payload modeling separates a successful lift from failure while increasing per-solve computation by only 20% relative to an approximate payload model. we show the flexibility of the approach by demonstrating that the same payload-aware formulation can serve as a dynamic motion retargeter, producing whole-body motion from human demonstrations that involve a payload, with feasibility benefits beyond previous kinematics-only formulations.">
+        <article class="paper-card" data-title="linkagent 1.0: bridging continuous human-robot interaction and long-horizon embodied task execution" data-summary="as robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. however, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution demands tracking step dependencies, adapting to mid-task changes, and verifying goal completion. to bridge this gap, we propose linkagent 1.0, an embodied multi-agent framework that closes the loop between user interaction and physical execution. within linkagent, an omni agent tracks associations across users, topics, and tasks to attribute multi-user requirements, resume interrupted topics, and route follow-up inputs to active tasks. in parallel, a task agent organizes long-horizon execution as a hierarchical task graph, dynamically replanning actions from visual observations, task memory, and goal verification while returning execution feedback to guide subsequent dialogue. regarding voice interaction, linkagent scores 79.12% on fdb v3 versus 74.02% for gemini live and achieves 85.00% timing recall on realtalk-cn versus 51.80% for qwen3.8 omni flash realtime. on voice-based service tasks, linkagent averages 58.11% success across $τ^2$-bench voice and vitabench versus 52.14% for the strongest integrated baseline, qwen-audio-agent. on long-horizon embodied tasks in tarsphere-bench, linkagent achieves 31.67% success on navigate-and-report and 36.11% on fetch-and-deliver, outperforming codex and openclaw and exceeding the 28.89% and 28.33% from phyagentos, the strongest embodied baseline. finally, real-robot deployments on the agibot a3 ultra humanoid robot in hotel reception and guided tour scenarios demonstrate the feasibility of coordinating continuous interaction with long-horizon execution in practice.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #7</span>
                 <div class="score-badge">
@@ -452,56 +452,56 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting</h2>
+            <h2 class="paper-title">LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Nicholas Adrian, Charles Khazoom, Shubham Singh et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Fan Bai, Zhe Wang, Yu Gu et al.</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#humanoid</span>
             </div>
             
-            <p class="paper-summary">Dynamic manipulation of heavy payloads presents a significant challenge for humanoid robots. The large inertia of the object can substantially affect the robot's dynamics and makes it difficult to ensure stability while simultaneously satisfying physical constraints. Using a whole-body model rather than a reduced model during motion planning can greatly improve the solution, but this is difficult because of its high computational demands. In this work, we present a payload-aware extension to a whole-body model predictive control (MPC) pipeline that represents the manipulated object explicitly as a coupled second body rather than lumping the payload into the robot as added mass or treating it as an external disturbance. We demonstrate the Dash humanoid dynamically lifting a barbell equivalent to 29% of the robot's mass using this framework at computation times suitable for real-time control. Explicit payload modeling separates a successful lift from failure while increasing per-solve computation by only 20% relative to an approximate payload model. We show the flexibility of the approach by demonstrating that the same payload-aware formulation can serve as a dynamic motion retargeter, producing whole-body motion from human demonstrations that involve a payload, with feasibility benefits beyond previous kinematics-only formulations.</p>
+            <p class="paper-summary">As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution demands tracking step dependencies, adapting to mid-task changes, and verifying goal completion. To bridge this gap, we propose LinkAgent 1.0, an embodied multi-agent framework that closes the loop between user interaction and physical execution. Within LinkAgent, an Omni Agent tracks associations across users, topics, and tasks to attribute multi-user requirements, resume interrupted topics, and route follow-up inputs to active tasks. In parallel, a Task Agent organizes long-horizon execution as a hierarchical task graph, dynamically replanning actions from visual observations, task memory, and goal verification while returning execution feedback to guide subsequent dialogue. Regarding voice interaction, LinkAgent scores 79.12% on FDB v3 versus 74.02% for Gemini Live and achieves 85.00% timing recall on RealTalk-CN versus 51.80% for Qwen3.8 Omni Flash Realtime. On voice-based service tasks, LinkAgent averages 58.11% success across $τ^2$-Bench Voice and VitaBench versus 52.14% for the strongest integrated baseline, Qwen-Audio-Agent. On long-horizon embodied tasks in TARSphere-Bench, LinkAgent achieves 31.67% success on Navigate-and-Report and 36.11% on Fetch-and-Deliver, outperforming Codex and OpenClaw and exceeding the 28.89% and 28.33% from PhyAgentOS, the strongest embodied baseline. Finally, real-robot deployments on the AgiBot A3 Ultra humanoid robot in hotel reception and guided tour scenarios demonstrate the feasibility of coordinating continuous interaction with long-horizon execution in practice.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18778v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22771v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18778v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22771v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="sleeve: robot-gated interventions from critic value trends in reinforcement learning" data-summary="in reinforcement learning (rl) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. one way to mitigate this problem is through human intervention. an operator can take over mid-episode to help the robot make progress, then return control to the policy to complete the task. such interventions can be human-gated, where the operator decides when to step in, or robot-gated, where the robot decides when to ask for help. human gating requires the operator to watch the entire training run, whereas robot gating requires attention only when an intervention is requested. most existing robot-gated methods have been developed for imitation learning (il), or use a separate model to decide when to intervene. we propose sleeve (slope-based evaluation of value estimates), a robot-gated method that applies linear regression to estimate the temporal trend in the q-values of the policy's actions over a sliding window. a non-positive slope triggers a request for human help. the intervention criterion uses the existing rl critic without requiring a separate model or additional training data. across four simulated robosuite tasks and two real-world assembly tasks, sleeve matches or exceeds the success rate of human-gated fine-tuning on all but one task. we ablate intervention timing, duration, and necessity, showing how each affects learning.">
+        <article class="paper-card" data-title="rewam: a unified framework for representation-centric analysis of world-action modeling" data-summary="world-action models (wams) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. we propose rewam, a unified framework for studying how world representations shape planning. under a common architecture, rewam instantiates inverse dynamics model, world model, and world-action model across nine representations spanning vae latents, visual foundation features, and driving-specific bev features, while making even implicit foundation latents visually inspectable as videos. we evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. rewam achieves strong planning performance, reaching 91.6 pdms on navtest and 39.3 epdms on navhard. its efficient variant retains 91.6 pdms on navtest at 59 ms, 3.6x faster than inference with future-world generation.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #8</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">80</span>
+                    <span class="score-value">90</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning</h2>
+            <h2 class="paper-title">ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-11</span>
-                <span>✍️ Karyna Volokhatiuk, Miguel Angel Rogel Garcia, Nicholas A. Rhinehart et al.</span>
+                <span>🗓️ 2026-12-14</span>
+                <span>✍️ Dongxu Wei, Minqing Huang, Tingguang Zhou et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#reinforcement learning</span>
+                <span class="badge">#world model</span>
             </div>
             
-            <p class="paper-summary">In reinforcement learning (RL) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. One way to mitigate this problem is through human intervention. An operator can take over mid-episode to help the robot make progress, then return control to the policy to complete the task. Such interventions can be human-gated, where the operator decides when to step in, or robot-gated, where the robot decides when to ask for help. Human gating requires the operator to watch the entire training run, whereas robot gating requires attention only when an intervention is requested. Most existing robot-gated methods have been developed for imitation learning (IL), or use a separate model to decide when to intervene. We propose SLEEVE (SLopE-based Evaluation of Value Estimates), a robot-gated method that applies linear regression to estimate the temporal trend in the Q-values of the policy's actions over a sliding window. A non-positive slope triggers a request for human help. The intervention criterion uses the existing RL critic without requiring a separate model or additional training data. Across four simulated robosuite tasks and two real-world assembly tasks, SLEEVE matches or exceeds the success rate of human-gated fine-tuning on all but one task. We ablate intervention timing, duration, and necessity, showing how each affects learning.</p>
+            <p class="paper-summary">World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.18798v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.22746v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.18798v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.22746v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
