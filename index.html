@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embodied AI & Robotics Intelligence Digest — December 16, 2026</title>
+    <title>Embodied AI & Robotics Intelligence Digest — December 17, 2026</title>
     <style>
         :root {
             --bg-base: #080c14;
@@ -242,7 +242,7 @@
         <header>
             <span class="pill-brand">Autonomous Research Intelligence</span>
             <h1>Embodied AI & Physical Frontier Briefing</h1>
-            <p class="subtitle">Compiled on December 16, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
+            <p class="subtitle">Compiled on December 17, 2026 • Ranked top 8 strategic breakthroughs out of incoming preprints.</p>
             
             <div class="controls">
                 <input type="text" id="filterInput" class="search-box" placeholder="Filter papers by keywords (e.g. humanoid, tactile, diffusion)...">
@@ -251,167 +251,167 @@
 
         <main id="paperList">
             
-        <article class="paper-card" data-title="hierarchical policy learning for dexterous manipulation: status and future" data-summary="modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. in recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (vla) models and world action models (wams) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. this survey divides a dexterous manipulation system into system~2 for task decision-making, system~1 for motion generation, and system~0 for contact execution. we review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. on this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with system~1 and system~0 separated by the interaction-feedback loop and system~2 and system~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.">
+        <article class="paper-card" data-title="effectvla: grounding action representations through effect prediction" data-summary="recent vision-language-action (vla) models leverage future prediction to enhance robotic manipulation. however, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit. we introduce effectvla, a framework that grounds action representations through action-conditioned effect prediction. rather than directly predicting future observations, effectvla predicts action-induced changes in latent visual space from the internal representations of the action expert, explicitly connecting action generation with its observable consequences. this auxiliary objective requires no additional computation during inference. we further extend effectvla to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. experiments on libero, libero-plus, and dexjoco demonstrate competitive performance, with improvements across multiple generalization and dexterous manipulation settings.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #1</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">240</span>
+                    <span class="score-value">165</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Hierarchical Policy Learning for Dexterous Manipulation: Status and Future</h2>
+            <h2 class="paper-title">EffectVLA: Grounding Action Representations through Effect Prediction</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Yunsong Zhou, Kailin Li, Xiaosong Jia et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Menglin Zou, Zhirui Sun, Qin Wan et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#humanoid</span><span class="badge">#reinforcement learning</span><span class="badge">#dexterous manipulation</span><span class="badge">#vision-language-action</span><span class="badge">#vla</span>
+                <span class="badge">#dexterous manipulation</span><span class="badge">#vision-language-action</span><span class="badge">#vla</span>
             </div>
             
-            <p class="paper-summary">Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.</p>
+            <p class="paper-summary">Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit. We introduce EffectVLA, a framework that grounds action representations through action-conditioned effect prediction. Rather than directly predicting future observations, EffectVLA predicts action-induced changes in latent visual space from the internal representations of the action expert, explicitly connecting action generation with its observable consequences. This auxiliary objective requires no additional computation during inference. We further extend EffectVLA to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. Experiments on LIBERO, LIBERO-Plus, and DexJoCo demonstrate competitive performance, with improvements across multiple generalization and dexterous manipulation settings.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24999v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.25986v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.24999v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.25986v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="camera is all you need: teaching vla contact-rich manipulation without force sensors" data-summary="vision-language-action models (vlas) have become remarkably capable at visually guided manipulation, yet they still struggle with contact-rich tasks such as insertion and pressing, which depend on how hard the robot presses as well as where it moves. the usual remedy is to add force/torque sensors or tactile skins and feed their readings to the policy, adding cost and hardware. we argue that the force is already in the demonstrations. on a compliant arm, pressing means commanding a position the arm cannot reach, so the demonstrations record a small contact offset between the commanded and the reached position. we present extra (external-torque residual adaptation), which uses this offset to decouple motion from contact: a vla trained on reached positions predicts where to move from images and language, and a lightweight residual predicts the contact offset from external joint torque, estimated from the robot's own joint motion and motor effort. extra needs no force sensors, few demonstrations, and no change to the vla architecture. on four real-robot contact-rich tasks, it more than doubles the success rate of $π_{0.5}$, from 40% to 85%, improves all three vlas we tested, and carries over to a second robot with a different compliant controller.">
+        <article class="paper-card" data-title="laro: look-ahead and roll-out with a dual-mode world-action model for visual navigation" data-summary="image-goal visual navigation requires balancing fast reactive control with forward planning: end-to-end policies lack action verification, whereas generative world models incur high diffusion latency. we propose laro (look-ahead and roll-out), a dual-mode world-action model that uses one latent world model to guide trajectory generation and evaluate candidates in real time. look-ahead predicts goal-conditioned future states and decodes a draft via inverse dynamics to guide diffusion sampling and fusion. roll-out masks the goal to predict all candidates' visual outcomes in one pass, then ranks them by similarity to the goal image. to avoid costly pixel reconstruction, we learn a compact latent space for navigation in two stages. stage i combines spatiotemporal fusion, navigation supervision, and vggt distillation to encode ego-motion and 3d geometry. stage ii freezes an encoder copy to provide stable future latent targets. laro reaches 1.13/0.33 macro ate/rpe across four real-world navigation datasets, 41.5% simulation and 86.7% zero-shot quadruped success rates with substantially fewer collisions, and 10 hz onboard deployment.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #2</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">135</span>
+                    <span class="score-value">125</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors</h2>
+            <h2 class="paper-title">LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Wenrui Xie, Ziyu Wan, Jialong Li et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Zonghui Hua, Hao Su, Yuehao Huang et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
+                <span class="badge">#world model</span><span class="badge">#quadruped</span>
             </div>
             
-            <p class="paper-summary">Vision-language-action models (VLAs) have become remarkably capable at visually guided manipulation, yet they still struggle with contact-rich tasks such as insertion and pressing, which depend on how hard the robot presses as well as where it moves. The usual remedy is to add force/torque sensors or tactile skins and feed their readings to the policy, adding cost and hardware. We argue that the force is already in the demonstrations. On a compliant arm, pressing means commanding a position the arm cannot reach, so the demonstrations record a small contact offset between the commanded and the reached position. We present ExTra (External-Torque Residual Adaptation), which uses this offset to decouple motion from contact: a VLA trained on reached positions predicts where to move from images and language, and a lightweight residual predicts the contact offset from external joint torque, estimated from the robot's own joint motion and motor effort. ExTra needs no force sensors, few demonstrations, and no change to the VLA architecture. On four real-robot contact-rich tasks, it more than doubles the success rate of $π_{0.5}$, from 40% to 85%, improves all three VLAs we tested, and carries over to a second robot with a different compliant controller.</p>
+            <p class="paper-summary">Image-goal visual navigation requires balancing fast reactive control with forward planning: end-to-end policies lack action verification, whereas generative world models incur high diffusion latency. We propose LARO (Look-Ahead and Roll-Out), a dual-mode world-action model that uses one latent world model to guide trajectory generation and evaluate candidates in real time. Look-Ahead predicts goal-conditioned future states and decodes a draft via inverse dynamics to guide diffusion sampling and fusion. Roll-Out masks the goal to predict all candidates' visual outcomes in one pass, then ranks them by similarity to the goal image. To avoid costly pixel reconstruction, we learn a compact latent space for navigation in two stages. Stage I combines spatiotemporal fusion, navigation supervision, and VGGT distillation to encode ego-motion and 3D geometry. Stage II freezes an encoder copy to provide stable future latent targets. LARO reaches 1.13/0.33 macro ATE/RPE across four real-world navigation datasets, 41.5% simulation and 86.7% zero-shot quadruped success rates with substantially fewer collisions, and 10 Hz onboard deployment.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24864v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.26008v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.24864v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.26008v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="smoke before fire: sequential vla failure detection for timely robot-use agent intervention" data-summary="early failure detection for frozen vision-language-action (vla) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (ruas), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. in contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. motivated by this, we propose reset (resetting sequential evidence testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. reset trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regularization, and deploys the self-resetting shiryaev-roberts recursion with a constant threshold from inner leave-one-task-out calibration. experiments across seven cohorts spanning three vlas and three benchmarks show that one reset model per fold outperforms strong monitoring baselines in timeliness and stability, while triggering timely rua takeover that substantially improves closed-loop recovery on alarmed episodes.">
+        <article class="paper-card" data-title="extending behavior foundation models for interaction-aware humanoid control" data-summary="humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. behavior foundation models (bfms) have recently emerged as a promising paradigm for achieving these capabilities. by decoupling behavior learning from task specifications, bfms enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. despite their strong performance in locomotion, however, existing bfms struggle to achieve comparable proficiency in interaction tasks. in this work, we present \textbf{extendbfm}, a novel pretraining framework that extends bfms to interaction-aware humanoid control. first, we identify limitations in the existing pretraining paradigm and introduce a unified objective that jointly learns how the humanoid should satisfy kinematic constraints through coordinated whole-body motions and how the surrounding environment should evolve in response to the humanoid's behavior. second, we extend the current control interface with reference contact labels that convey when and where contact is expected without exposing the contacted entity, preserving a humanoid-centric formulation while providing sufficient expressiveness to capture diverse interaction patterns. third, we conduct extensive experiments in simulation and the real world to validate the proposed unified paradigm and control interface design, and develop a deployment scheme that delineates the role of bfms in sim-to-real transfer. our method achieves superior performance across both locomotion and interaction tasks, establishing extendbfm as a promising step toward general-purpose humanoid whole-body control.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #3</span>
-                <div class="score-badge">
-                    <span class="score-label">Priority Index</span>
-                    <span class="score-value">135</span>
-                </div>
-            </div>
-            
-            <h2 class="paper-title">Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention</h2>
-            
-            <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Guiyi Wu, Zhuzi Cheng, Siyuan Xu</span>
-            </div>
-            
-            <div class="badge-cluster">
-                <span class="badge">#vision-language-action</span><span class="badge">#vla</span>
-            </div>
-            
-            <p class="paper-summary">Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. Motivated by this, we propose ReSET (Resetting Sequential Evidence Testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. ReSET trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regularization, and deploys the self-resetting Shiryaev-Roberts recursion with a constant threshold from inner leave-one-task-out calibration. Experiments across seven cohorts spanning three VLAs and three benchmarks show that one ReSET model per fold outperforms strong monitoring baselines in timeliness and stability, while triggering timely RUA takeover that substantially improves closed-loop recovery on alarmed episodes.</p>
-            
-            <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24820v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                    View PDF
-                </a>
-                <a href="http://arxiv.org/abs/2612.24820v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    arXiv Page &rarr;
-                </a>
-            </div>
-        </article>
-        
-        <article class="paper-card" data-title="grounding dexterous world action models in physical representations" data-summary="world action models (wams) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. this suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. we present sage-dexman, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3d point flow of hand-object interaction, kinematically defined hand topology, and robot actions. camera projection, local 3d motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. on 22 simulated and six real-world dexterous manipulation tasks, sage-dexman outperforms state-of-the-art vlas and wams, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.">
-            <div class="card-meta-top">
-                <span class="rank-tag">TOP #4</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
                     <span class="score-value">120</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Grounding Dexterous World Action Models in Physical Representations</h2>
+            <h2 class="paper-title">Extending Behavior Foundation Models for Interaction-Aware Humanoid Control</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Chaojian Shi, Xulan Qiu, Hangxu Liu et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Kangning Yin, Weishuai Zeng, Xiang Zhuo et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#dexterous manipulation</span><span class="badge">#vla</span>
+                <span class="badge">#humanoid</span><span class="badge">#locomotion</span>
             </div>
             
-            <p class="paper-summary">World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.</p>
+            <p class="paper-summary">Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities. By decoupling behavior learning from task specifications, BFMs enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. Despite their strong performance in locomotion, however, existing BFMs struggle to achieve comparable proficiency in interaction tasks. In this work, we present \textbf{ExtendBFM}, a novel pretraining framework that extends BFMs to interaction-aware humanoid control. First, we identify limitations in the existing pretraining paradigm and introduce a unified objective that jointly learns how the humanoid should satisfy kinematic constraints through coordinated whole-body motions and how the surrounding environment should evolve in response to the humanoid's behavior. Second, we extend the current control interface with reference contact labels that convey when and where contact is expected without exposing the contacted entity, preserving a humanoid-centric formulation while providing sufficient expressiveness to capture diverse interaction patterns. Third, we conduct extensive experiments in simulation and the real world to validate the proposed unified paradigm and control interface design, and develop a deployment scheme that delineates the role of BFMs in sim-to-real transfer. Our method achieves superior performance across both locomotion and interaction tasks, establishing ExtendBFM as a promising step toward general-purpose humanoid whole-body control.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24998v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.26057v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.24998v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.26057v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="pokebot: physics-ready digital twins from a phone and a poke" data-summary="visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. we introduce pokebot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. pokebot provides the missing interaction measurements: a person pushing objects with a us$20 force probe and a phone/tablet with lidar depth. our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. pokebot scales to complex environments and objects. paired with recent advances in monocular agentic scene-reconstruction methods, pokebot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from vlm guesses. we also demonstrate sim2real transfer of pokebot assets in 129 real robot rollouts across three different embodiments.">
+        <article class="paper-card" data-title="hoi2roi: toward reliable indoor humanoid loco-manipulation from generated human-object interaction" data-summary="teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. two recent advances could lift this bottleneck. generative human-object interaction (hoi) models synthesize diverse rearrangement motions in 3d scenes, and foundation trackers such as sonic imitate unseen human motions on real humanoids. together, they would turn any hoi generator into a zero-shot skill planner. yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. rather than retraining the generator for each robot, we keep it frozen and make the execution robust. our method, hoi2roi, builds on sonic with two simple components. online latent steering shifts sonic's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. instead of engineering rewards, flaw-aware augmentation fine-tunes sonic on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned sonic for interaction and the original one for walking. to evaluate this setting, we introduce hoi2roi-bench, 346 tasks from three hoi generators in rooms reconstructed from real scans. trained only on omomo pick-and-place, hoi2roi raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real unitree g1. to our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated hoi, on a real humanoid in real indoor scenes.">
+            <div class="card-meta-top">
+                <span class="rank-tag">TOP #4</span>
+                <div class="score-badge">
+                    <span class="score-label">Priority Index</span>
+                    <span class="score-value">115</span>
+                </div>
+            </div>
+            
+            <h2 class="paper-title">HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction</h2>
+            
+            <div class="author-row">
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Tuan Anh Tran, Phan Trong Dai, Quoc Bao Pham et al.</span>
+            </div>
+            
+            <div class="badge-cluster">
+                <span class="badge">#humanoid</span><span class="badge">#teleoperation</span>
+            </div>
+            
+            <p class="paper-summary">Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.</p>
+            
+            <div class="card-action-bar">
+                <a href="http://arxiv.org/pdf/2612.26246v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    View PDF
+                </a>
+                <a href="http://arxiv.org/abs/2612.26246v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    arXiv Page &rarr;
+                </a>
+            </div>
+        </article>
+        
+        <article class="paper-card" data-title="narcissus: any-video, any-robot real-to-sim for sim-to-real agent evolution" data-summary="a visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. for embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. we present narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. from ordinary robot video and known robot geometry (with joint or depth logs when available), narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. across diverse tabletop, bimanual, mobile, and humanoid robots, narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. on our bimanual yam workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #5</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">90</span>
+                    <span class="score-value">95</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">PokeBot: Physics-Ready Digital Twins from a Phone and a Poke</h2>
+            <h2 class="paper-title">Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Yuze Cai, Zehao Wen, Justin Ely et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Jin Cao, Wenkun He, Shixun Huang et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#sim2real</span>
+                <span class="badge">#humanoid</span>
             </div>
             
-            <p class="paper-summary">Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.</p>
+            <p class="paper-summary">A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.25144v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.26114v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.25144v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.26114v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="hwm-0 technical report: scaling robot learning through unified world modeling" data-summary="building generalist robots requires learning from diverse world experience beyond robot demonstrations. we introduce hwm-0 (horizon world model), a unified world model that integrates embodied understanding, world prediction, and action prediction. by jointly modeling task semantics, visual dynamics, and shared task-space actions, hwm-0 learns from over 100,000 hours of human, robot, and simulated experience. a single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. scaling egocentric experience improves action prediction and closed-loop robot execution. hwm-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. these results support unified world modeling as a scalable foundation for robot learning.">
+        <article class="paper-card" data-title="eventgate: hand-object interaction-weighted event gating for proactive robotic assistance" data-summary="conventional request-driven human-robot interaction (hri) relies on user-issued requests to initiate robotic assistance. during collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. in dynamic workspaces, background motion can obscure task-state transitions, and continuous semantic reasoning incurs computation outside task-relevant event windows. we propose eventgate, a world model-based gating framework that selects event windows from observed human behavior for targeted assessment of assistance needs. the proposed interactformer combines object-centric prediction with hand--object interaction weighting to localize task-state transitions within coarse motion intervals. evaluations spanning dynamic assembly scenes, real-world manipulation tasks, and physical tool delivery demonstrate the feasibility of the proposed framework. by restricting semantic reasoning to selected event windows, eventgate limits redundant inference and supports timely proactive robotic assistance.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #6</span>
                 <div class="score-badge">
@@ -420,88 +420,88 @@
                 </div>
             </div>
             
-            <h2 class="paper-title">HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling</h2>
+            <h2 class="paper-title">EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Xinjiang Wang, Xia Chen, Zhihao Sun et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Lisheng Chen, Fengkai Liu, Liyun Zhang</span>
             </div>
             
             <div class="badge-cluster">
                 <span class="badge">#world model</span>
             </div>
             
-            <p class="paper-summary">Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning.</p>
+            <p class="paper-summary">Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-state transitions, and continuous semantic reasoning incurs computation outside task-relevant event windows. We propose EventGate, a world model-based gating framework that selects event windows from observed human behavior for targeted assessment of assistance needs. The proposed InteractFormer combines object-centric prediction with hand--object interaction weighting to localize task-state transitions within coarse motion intervals. Evaluations spanning dynamic assembly scenes, real-world manipulation tasks, and physical tool delivery demonstrate the feasibility of the proposed framework. By restricting semantic reasoning to selected event windows, EventGate limits redundant inference and supports timely proactive robotic assistance.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24933v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.26362v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.24933v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.26362v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="anneal: hand pose, camera trajectory, and action language from a single world model for egocentric video" data-summary="scaling dexterous robot manipulation from human egocentric video requires converting raw rgb recordings into frame-aligned supervision: metric 3d poses for both hands and the head camera, paired with per-hand action language on the same timeline. existing multi-model pipelines chain independent detectors, slam, depth estimators, and vlms that compound occlusion dropouts, scale drift, and cross-modal desynchronization. we present anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen cosmos 3 mixture-of-transformers (mot) world model to predict action language, bimanual 3d hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo rgb streams. processing a video clip at a time in one pass amortizes the 15.2b backbone into 6.7 s per 16-second clip on one gpu via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. the generation tower regresses continuous 3d hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. across arctic, hot3d, and egostandard, anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3d pose error (mp-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation rpe with lightweight klt bundle adjustment). we introduce annealbench (49 egocentric manipulation clips), where anneal scores 69.33 overall (+7.47 over unadapted cosmos 3, comparable to gpt-6.3 astra at 72.39, with top 0.820 transition precision). scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.">
+        <article class="paper-card" data-title="foursight: foreseeing and fixing the four sources of lost success in imitation policies" data-summary="where does a generative imitation policy lose success? we show that the answer has structure and can be measured on the policy's own states before any training. a new inference noise flips the outcome of 43% of a diffusion policy's episodes; models trained on the same data fall into initialization basins up to 25 points apart; on 5% of stackcube starts all five training seeds fail although the demonstrator solves 96% of them. we split lost success, operationally, into four sources along the life of a policy - bias in the data, seed in training, noise in sampling, rollout in execution - and measure what each can still return with simulator forks and held-out continuations. the dominant source changes from task to task. foursight turns this diagnosis into one objective: advantage-weighted maximum likelihood on the student's own states, where the four sources are four candidate generators and advantages are monte-carlo estimates from real forks. budget follows measured headroom per cost with leave-one-out calibration, a gate prevents regression, and deployment stays one network with single-pass inference. with the same base policies and simulation budget as the strongest published method (training the extra seeds costs foursight 2.2-2.3 times a baseline's gpu time on maniskill3), foursight raises success from 61.6% to 78.0% on transport and leads the best baseline by +5.4 to +10.9 points on five tasks across robomimic, robosuite/mimicgen and maniskill3 (+24.2 on peg insertion at four times the budget). on libero-90 with pi0.5 it raises success from 44.0% to 66.5%; its lead over golden ticket is not significant at the same budget (+1.5 points) and is +4.1 at twice the budget. with an expert, it lifts peg insertion from 28.2% to 84.4% with 1,130 calls, +17.8 points over thriftydagger-style selection and +13.6 over full dagger with 10,000 calls.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #7</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">90</span>
+                    <span class="score-value">85</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video</h2>
+            <h2 class="paper-title">FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Pingxin Ku, Runze Lv, Siyuan Chen et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Yuefeng Shi, Han Dong, Ran Zhao et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#world model</span>
+                <span class="badge">#diffusion policy</span>
             </div>
             
-            <p class="paper-summary">Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.</p>
+            <p class="paper-summary">Where does a generative imitation policy lose success? We show that the answer has structure and can be measured on the policy's own states before any training. A new inference noise flips the outcome of 43% of a diffusion policy's episodes; models trained on the same data fall into initialization basins up to 25 points apart; on 5% of StackCube starts all five training seeds fail although the demonstrator solves 96% of them. We split lost success, operationally, into four sources along the life of a policy - Bias in the data, Seed in training, Noise in sampling, Rollout in execution - and measure what each can still return with simulator forks and held-out continuations. The dominant source changes from task to task. FourSight turns this diagnosis into one objective: advantage-weighted maximum likelihood on the student's own states, where the four sources are four candidate generators and advantages are Monte-Carlo estimates from real forks. Budget follows measured headroom per cost with leave-one-out calibration, a gate prevents regression, and deployment stays one network with single-pass inference. With the same base policies and simulation budget as the strongest published method (training the extra seeds costs FourSight 2.2-2.3 times a baseline's GPU time on ManiSkill3), FourSight raises success from 61.6% to 78.0% on Transport and leads the best baseline by +5.4 to +10.9 points on five tasks across RoboMimic, robosuite/MimicGen and ManiSkill3 (+24.2 on peg insertion at four times the budget). On LIBERO-90 with pi0.5 it raises success from 44.0% to 66.5%; its lead over Golden Ticket is not significant at the same budget (+1.5 points) and is +4.1 at twice the budget. With an expert, it lifts peg insertion from 28.2% to 84.4% with 1,130 calls, +17.8 points over ThriftyDAgger-style selection and +13.6 over full DAgger with 10,000 calls.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.24835v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.25992v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.24835v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.25992v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
         </article>
         
-        <article class="paper-card" data-title="modeling interaction-aware driving behavior using graph-based representations and multi-agent reinforcement learning" data-summary="modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. to address this task, we propose a combination of graph-based representations of the environment with marl. by utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. building upon this representation, marl enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. sharing the learned policy among all agents allows us to leverage ppo, a policy gradient rl algorithm. to evaluate our proposed model, we conduct experiments in a roundabout scenario from the interaction dataset and compare it to a model learned via bc. the results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.">
+        <article class="paper-card" data-title="fast monitor, slow agent: learning phase-aware monitors for robot code policies via dynamically stratified grpo" data-summary="vision-language models (vlms) are increasingly used to generate robot control programs from natural language instructions and visual observations. in code as policies (cap), a program can advance even when an action fails, yet asking the agent to verify every step can slow execution. we present fast monitor, slow agent (fmsa), which learns when to interrupt a robot code policy for review. the monitor applies phase-specific rules and requests a pause if execution deviates from the plan. the cap agent then decides whether to resume, revise the code, or terminate the task. we train the monitor with dynamically stratified group relative policy optimization (grpo). periodic reassessment prioritizes video windows that elicit decision or formatting errors. we test qwen3.5-9b offline on 607 video windows from 20 simulated pick-and-place trials, scoring each response separately. fine-tuning raises intervention recall from 19.82% to 96.40% and lowers the false-positive rate from 3.77% to 0.26%. on 35 trials with unseen objects and scene layouts, recall reaches 98.31% at a 2.80% false-positive rate. in a closed-loop aspire simulation, a 27b monitor flags a placement error. the agent revises the code, and the robot completes the task without a reset.">
             <div class="card-meta-top">
                 <span class="rank-tag">TOP #8</span>
                 <div class="score-badge">
                     <span class="score-label">Priority Index</span>
-                    <span class="score-value">80</span>
+                    <span class="score-value">50</span>
                 </div>
             </div>
             
-            <h2 class="paper-title">Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning</h2>
+            <h2 class="paper-title">Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO</h2>
             
             <div class="author-row">
-                <span>🗓️ 2026-12-15</span>
-                <span>✍️ Fabian Konstantinidis, Moritz Sackmann, Ulrich Hofmann et al.</span>
+                <span>🗓️ 2026-12-16</span>
+                <span>✍️ Chen Chen, Jiawei An, Jun Ma et al.</span>
             </div>
             
             <div class="badge-cluster">
-                <span class="badge">#reinforcement learning</span>
+                <span class="badge badge-muted">#frontier</span>
             </div>
             
-            <p class="paper-summary">Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose a combination of graph-based representations of the environment with MARL. By utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. Building upon this representation, MARL enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. Sharing the learned policy among all agents allows us to leverage PPO, a policy gradient RL algorithm. To evaluate our proposed model, we conduct experiments in a roundabout scenario from the INTERACTION dataset and compare it to a model learned via BC. The results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.</p>
+            <p class="paper-summary">Vision-language models (VLMs) are increasingly used to generate robot control programs from natural language instructions and visual observations. In Code as Policies (CaP), a program can advance even when an action fails, yet asking the agent to verify every step can slow execution. We present Fast Monitor, Slow Agent (FMSA), which learns when to interrupt a robot code policy for review. The monitor applies phase-specific rules and requests a pause if execution deviates from the plan. The CaP agent then decides whether to resume, revise the code, or terminate the task. We train the monitor with dynamically stratified Group Relative Policy Optimization (GRPO). Periodic reassessment prioritizes video windows that elicit decision or formatting errors. We test Qwen3.5-9B offline on 607 video windows from 20 simulated pick-and-place trials, scoring each response separately. Fine-tuning raises intervention recall from 19.82% to 96.40% and lowers the false-positive rate from 3.77% to 0.26%. On 35 trials with unseen objects and scene layouts, recall reaches 98.31% at a 2.80% false-positive rate. In a closed-loop ASPIRE simulation, a 27B monitor flags a placement error. The agent revises the code, and the robot completes the task without a reset.</p>
             
             <div class="card-action-bar">
-                <a href="http://arxiv.org/pdf/2612.25046v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <a href="http://arxiv.org/pdf/2612.26338v1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                     View PDF
                 </a>
-                <a href="http://arxiv.org/abs/2612.25046v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="http://arxiv.org/abs/2612.26338v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     arXiv Page &rarr;
                 </a>
             </div>
